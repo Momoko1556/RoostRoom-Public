@@ -1,0 +1,119 @@
+{
+  "scope": "reviewed Classic action rasters against immutable 4dir references; crown-to-chin at common furniture depth",
+  "worldY": 330,
+  "tolerance": 0.08,
+  "canonical": {
+    "peach": 55.9,
+    "ink": 56.3
+  },
+  "poses": [
+    {
+      "role": "peach",
+      "pose": "sit",
+      "path": "paint/people/女性/1号/peach-sit.webp",
+      "canvas": [
+        256,
+        360
+      ],
+      "crown": [
+        128,
+        50
+      ],
+      "chin": [
+        130,
+        151
+      ],
+      "sha256": "1ede258ec430ae3b5c634bfc3f0ce622ee47b3dd0fcdd4bf966a21cd815857fa"
+    },
+    {
+      "role": "peach",
+      "pose": "read",
+      "path": "paint/people/女性/1号/peach-read.webp",
+      "canvas": [
+        256,
+        360
+      ],
+      "crown": [
+        125,
+        50
+      ],
+      "chin": [
+        132,
+        154
+      ],
+      "sha256": "8ba0a76a26ceac540b1534d53aedbfcd1dbe3e6bb9940da165680c26d7fbe80a"
+    },
+    {
+      "role": "ink",
+      "pose": "sit",
+      "path": "paint/people/男性/1号/ink-sit.webp",
+      "canvas": [
+        256,
+        360
+      ],
+      "crown": [
+        124,
+        56
+      ],
+      "chin": [
+        131,
+        155
+      ],
+      "sha256": "970b3870c5ce5c2d92d0622790e4b3a64ddcb6b2d17d692cadb1f7674e20c2ec"
+    },
+    {
+      "role": "ink",
+      "pose": "read",
+      "path": "paint/people/男性/1号/ink-read.webp",
+      "canvas": [
+        256,
+        360
+      ],
+      "crown": [
+        132,
+        56
+      ],
+      "chin": [
+        131,
+        155
+      ],
+      "sha256": "b8b4d3bbc1e578d88b70cd1ebcbb7ee5092ba5c9a82fc0b489621231e5fad266"
+    },
+    {
+      "role": "ink",
+      "pose": "play",
+      "path": "paint/people/男性/1号/ink-play.webp",
+      "canvas": [
+        256,
+        360
+      ],
+      "crown": [
+        121,
+        56
+      ],
+      "chin": [
+        128,
+        147
+      ],
+      "sha256": "ecb85b6b36342edef4ecaa0593368d302628fa1fca165d96a61aa3880990c1f6"
+    },
+    {
+      "role": "peach",
+      "pose": "play",
+      "path": "paint/people/女性/1号/peach-play.webp",
+      "canvas": [
+        256,
+        360
+      ],
+      "crown": [
+        128,
+        50
+      ],
+      "chin": [
+        131,
+        156
+      ],
+      "sha256": "b71cf9c80fdda4c7c55c72c61060d959e32162cc42b8602fe1f743807408eacb"
+    }
+  ]
+}

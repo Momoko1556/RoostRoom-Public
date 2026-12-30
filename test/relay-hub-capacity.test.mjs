@@ -1,0 +1,47 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawn,execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {createServer} from 'node:net';
+import {randomBytes,createHash} from 'node:crypto';
+import {mkdtemp,writeFile,readFile,mkdir,copyFile,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {once} from 'node:events';
+import {setTimeout as delay} from 'node:timers/promises';
+const exec=promisify(execFile),rand=()=>randomBytes(32).toString('base64url'),hash=v=>createHash('sha256').update(v).digest('hex');
+async function allocate(){const s=createServer();s.listen(0,'127.0.0.1');await once(s,'listening');const port=s.address().port;await new Promise(r=>s.close(r));return port;}
+test('loopback admin CLI: pilot capacity and isolated metadata recovery',{timeout:20000},async t=>{
+ const base=await mkdtemp(join(tmpdir(),'roost-cli-audit-')),data=join(base,'data'),restored=join(base,'restore'),key=join(base,'admin.key');
+ const token=rand();await writeFile(key,token+'\n',{mode:0o600});
+ const port=await allocate(),adminPort=await allocate();
+ const env={...process.env,ROOST_RELAY_PUBLIC_ORIGIN:'https://relay.example.com',ROOST_RELAY_DATA:data,ROOST_RELAY_INVITE_MODE:'1',ROOST_RELAY_ADMIN_FILE:key,ROOST_RELAY_PORT:String(port),ROOST_RELAY_ADMIN_PORT:String(adminPort),ROOST_RELAY_MAX_INSTALLATIONS:'2'};
+ delete env.ROOST_RELAY_ENROLLMENT_HASH;
+ let child;
+ const stop=async()=>{if(child&&child.exitCode===null&&child.signalCode===null){child.kill('SIGTERM');await once(child,'exit');}};
+ t.after(async()=>{await stop();await rm(base,{recursive:true,force:true});});
+ await assert.rejects(exec(process.execPath,['relay-hub.mjs'],{env:{...env,ROOST_RELAY_MAX_INSTALLATIONS:'25'}}),/Invite capacity/);
+ const cli=async(...args)=>JSON.parse((await exec(process.execPath,['relay-invites.mjs',...args],{env})).stdout);
+ async function launch(folder){env.ROOST_RELAY_DATA=folder;child=spawn(process.execPath,['--max-old-space-size=128','relay-hub.mjs'],{env,stdio:['ignore','ignore','ignore']});for(let i=0;i<60;i++){try{return await cli('list');}catch{await delay(100);}}throw Error('relay not ready');}
+ const request=(path,payload,headers={})=>fetch('http://127.0.0.1:'+port+path,{method:'POST',headers:{'content-type':'application/json',...headers},body:JSON.stringify(payload)});
+ const enroll=(code,secret)=>request('/relay/enroll',{code,installHash:hash(secret)});
+ assert.equal((await launch(data)).maxInstallations,2);
+ const a=await cli('issue','test-A','1'),b=await cli('issue','test-B','1');
+ await assert.rejects(cli('issue','overflow','1'));
+ assert.equal((await request('/issue',{},{authorization:'Bearer '+token})).status,404);
+ const x=rand(),y=rand();
+ assert.equal((await enroll(a.code,x)).status,200);
+ assert.deepEqual(await cli('cancel',b.id),{ok:true});assert.equal((await enroll(b.code,y)).status,403);
+ const c=await cli('issue','test-C','1');assert.equal((await enroll(c.code,y)).status,200);
+ assert.deepEqual(await cli('revoke',hash(y)),{ok:true});
+ const state=await cli('list');assert.deepEqual(state.installations.map(i=>i.id),[hash(x)]);
+ await stop();
+ const meta=join(data,'relay-auth-v1.json');
+ const raw=await readFile(meta,'utf8');for(const secret of [token,x,y,a.code,b.code,c.code])assert.ok(!raw.includes(secret),'raw credentials not in relay metadata');
+ await mkdir(restored,{mode:0o700});await copyFile(meta,join(restored,'relay-auth-v1.json'));
+ assert.deepEqual(await launch(restored),state);
+ const register=secret=>request('/relay/register',{pairHash:hash(rand()),approvalMode:true},{'x-roost-enrollment':secret});
+ assert.equal((await register(y)).status,403,'revoked installation stays revoked');
+ assert.equal((await register(x)).status,201,'active installation restored');
+ assert.equal((await enroll(c.code,y)).status,403,'revoked invitation stays invalid');
+});

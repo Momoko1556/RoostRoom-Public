@@ -1,0 +1,35 @@
+{
+  "classic": {
+    "sha256": "ff227beb2645a0197ee4e885823d1211914cb4c84b69bbf21b37f64eadd06ea6",
+    "bbox": [
+      85,
+      196,
+      168,
+      235
+    ],
+    "width": 256,
+    "height": 1080
+  },
+  "modern": {
+    "sha256": "75a7138219b70b2164bbd8781d9c88717167204e8afadfcca3ac1835d005daea",
+    "bbox": [
+      85,
+      188,
+      156,
+      221
+    ],
+    "width": 256,
+    "height": 1080
+  },
+  "vintage": {
+    "sha256": "110229016d7539a2add90be57ab0bee31fd8699b272661a932cd985908e358ec",
+    "bbox": [
+      89,
+      194,
+      166,
+      231
+    ],
+    "width": 256,
+    "height": 1080
+  }
+}

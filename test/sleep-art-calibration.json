@@ -1,0 +1,500 @@
+{
+  "themes": {
+    "classic": {
+      "pair": {
+        "ink": {
+          "crown": [
+            347,
+            97
+          ],
+          "chin": [
+            391,
+            312
+          ],
+          "soleY": 753
+        },
+        "peach": {
+          "crown": [
+            211,
+            147
+          ],
+          "chin": [
+            233,
+            362
+          ],
+          "soleY": 753
+        }
+      },
+      "solo": {
+        "ink": {
+          "crown": [
+            116,
+            56
+          ],
+          "chin": [
+            139,
+            151
+          ],
+          "soleY": 337
+        },
+        "peach": {
+          "crown": [
+            108,
+            50
+          ],
+          "chin": [
+            119,
+            151
+          ],
+          "soleY": 337
+        }
+      }
+    },
+    "modern": {
+      "pair": {
+        "ink": {
+          "crown": [
+            350,
+            75
+          ],
+          "chin": [
+            368,
+            329
+          ],
+          "soleY": 732
+        },
+        "peach": {
+          "crown": [
+            175,
+            236
+          ],
+          "chin": [
+            214,
+            405
+          ],
+          "soleY": 732,
+          "shoulder": [
+            180,
+            404
+          ],
+          "hip": [
+            176,
+            522
+          ],
+          "headWidth": 226
+        }
+      },
+      "solo": {
+        "ink": {
+          "crown": [
+            116,
+            51
+          ],
+          "chin": [
+            135,
+            152
+          ],
+          "soleY": 337
+        },
+        "peach": {
+          "crown": [
+            80,
+            61
+          ],
+          "chin": [
+            91,
+            151
+          ],
+          "soleY": 337,
+          "shoulder": [
+            99,
+            163
+          ],
+          "hip": [
+            100,
+            219
+          ],
+          "headWidth": 106
+        }
+      },
+      "supportedLean": {
+        "cheek": [
+          257,
+          384
+        ],
+        "support": [
+          262,
+          386
+        ]
+      }
+    },
+    "vintage": {
+      "pair": {
+        "ink": {
+          "crown": [
+            334,
+            44
+          ],
+          "chin": [
+            377,
+            265
+          ],
+          "soleY": 733
+        },
+        "peach": {
+          "crown": [
+            213,
+            116
+          ],
+          "chin": [
+            228,
+            343
+          ],
+          "soleY": 733,
+          "shoulder": [
+            198,
+            354
+          ],
+          "hip": [
+            178,
+            486
+          ]
+        }
+      },
+      "solo": {
+        "ink": {
+          "crown": [
+            100,
+            56
+          ],
+          "chin": [
+            117,
+            159
+          ],
+          "soleY": 338
+        },
+        "peach": {
+          "crown": [
+            95,
+            62
+          ],
+          "chin": [
+            104,
+            174
+          ],
+          "soleY": 338,
+          "shoulder": [
+            125,
+            193
+          ],
+          "hip": [
+            129,
+            248
+          ]
+        }
+      },
+      "supportedLean": {
+        "cheek": [
+          280,
+          315
+        ],
+        "support": [
+          283,
+          319
+        ],
+        "eyes": [
+          [
+            192,
+            274
+          ],
+          [
+            265,
+            306
+          ]
+        ]
+      }
+    }
+  },
+  "new_assets": [
+    {
+      "path": "public/paint/room/春日客厅/bed-ink.png",
+      "sha256": "3157fdcd4dce5a75c4c811ac366d040d8559a477abc38c0af3f2d2bc5b6151da",
+      "theme": "classic",
+      "asset": "bed-ink.png"
+    },
+    {
+      "path": "public/paint/room/春日客厅/bed-peach.png",
+      "sha256": "4c167e9a0627134646ae5c0e69278dc603cfe97c15909bc68f5f66e33cf134a2",
+      "theme": "classic",
+      "asset": "bed-peach.png"
+    },
+    {
+      "path": "public/paint/room/春日客厅/bed-both.png",
+      "sha256": "200db18cc983f5c9b442e3444cc889e965b4ed43afcd050162119ef2e7d8dd6c",
+      "theme": "classic",
+      "asset": "bed-both.png"
+    },
+    {
+      "path": "public/paint/people/双人/1号/sofa-nap-together.webp",
+      "sha256": "37f48f8167f60140b5ccdf4ed7a3d181aa568dab4615a44c080d5fc496a52330",
+      "theme": "classic",
+      "asset": "sofa-nap-together.webp"
+    },
+    {
+      "path": "public/paint/people/双人/1号/sofa-nap-together-breath.webp",
+      "sha256": "67acb4b22ba1224ff9a3dd43d415730d5da50a169e9dba29132bfa3c738d9848",
+      "theme": "classic",
+      "asset": "sofa-nap-together-breath.webp"
+    },
+    {
+      "path": "public/paint/room/现代轻奢/bed-ink.png",
+      "sha256": "96abdc9d90ec6080c34a15da15ceac94f73b1188c1b8badf8e9d8ee5c1bd8ec0",
+      "theme": "modern",
+      "asset": "bed-ink.png"
+    },
+    {
+      "path": "public/paint/room/现代轻奢/bed-peach.png",
+      "sha256": "e93a1126b13857cd7901dc980a7a21bd5aea570878db4f2b24489a685627c668",
+      "theme": "modern",
+      "asset": "bed-peach.png"
+    },
+    {
+      "path": "public/paint/room/现代轻奢/bed-both.png",
+      "sha256": "3eb71fb351647d2e1fc36cc038fc86b250e5ee8f38e7bc65aec6910ac0687eaf",
+      "theme": "modern",
+      "asset": "bed-both.png"
+    },
+    {
+      "path": "public/paint/people/双人/2号/sofa-nap-together.webp",
+      "sha256": "f80ffc07a2feea9123635d10c7b675eac420e2651eeb15636ed0fe1ccbb4b416",
+      "theme": "modern",
+      "asset": "sofa-nap-together.webp"
+    },
+    {
+      "path": "public/paint/people/双人/2号/sofa-nap-together-breath.webp",
+      "sha256": "559cfb179519dbf52698d31c90169c9599bfd1a6dc003fbdd70fb1fff942e311",
+      "theme": "modern",
+      "asset": "sofa-nap-together-breath.webp"
+    },
+    {
+      "path": "public/paint/room/欧式复古奢华/bed-ink.png",
+      "sha256": "c412d4f9940fb1984a70aa90cc2b059e5ab38b27e0345de853c455d59e417814",
+      "theme": "vintage",
+      "asset": "bed-ink.png"
+    },
+    {
+      "path": "public/paint/room/欧式复古奢华/bed-peach.png",
+      "sha256": "f05c1faeb9cd82500e59caa82f431f6b484ae136ba054b4c205face8a76a3dab",
+      "theme": "vintage",
+      "asset": "bed-peach.png"
+    },
+    {
+      "path": "public/paint/room/欧式复古奢华/bed-both.png",
+      "sha256": "842150b1bba1fc85afe329fe1ea4d97eda6e62ad28050636de3012ddc07190bd",
+      "theme": "vintage",
+      "asset": "bed-both.png"
+    },
+    {
+      "path": "public/paint/people/双人/3号/sofa-nap-together.webp",
+      "sha256": "165b3f3df2265b2dca62856889e5a6be85cc64557e71de8859012021f19ab6ea",
+      "theme": "vintage",
+      "asset": "sofa-nap-together.webp"
+    },
+    {
+      "path": "public/paint/people/双人/3号/sofa-nap-together-breath.webp",
+      "sha256": "1df71e6d25caf8594612c3380299d71a31447cf5dc509369d8f85fc89579fe76",
+      "theme": "vintage",
+      "asset": "sofa-nap-together-breath.webp"
+    }
+  ],
+  "old_assets": [
+    {
+      "old": "room/春日客厅/sofa-nap-together.webp",
+      "sha256": "95a1c73956d5bde47390c36d3229b8dbb920546837f90bd87533957af5596f93",
+      "bytes": 405622
+    },
+    {
+      "old": "room/春日客厅/bed-ink.png",
+      "sha256": "7a4ba50dc9b95b43213b1008348d7e6631257be95cb2d3104d40e7f74e24f9d6",
+      "bytes": 286321
+    },
+    {
+      "old": "room/春日客厅/bed-peach.png",
+      "sha256": "16a530ae5df285b2939f4397e5cf92b9252e7c7dfb2d601840f2be0d6080fb81",
+      "bytes": 283006
+    },
+    {
+      "old": "room/春日客厅/bed-both.png",
+      "sha256": "a19336b84457a7b42002dc3e3fbb2437bf8f62ecd8e8cda026d5432fcbf0d8cf",
+      "bytes": 295872
+    },
+    {
+      "old": "room/现代轻奢/sofa-nap-together.webp",
+      "sha256": "60ace78fcb4fc0d5338fa064d3e5efbca802487f490d239aad081919bef836e4",
+      "bytes": 294034
+    },
+    {
+      "old": "room/现代轻奢/bed-ink.png",
+      "sha256": "26472f16b5a76efbd5136eda57c19b84b2e9166e2999896bd4c82ba92eb6b0d2",
+      "bytes": 279592
+    },
+    {
+      "old": "room/现代轻奢/bed-peach.png",
+      "sha256": "6497fdaa1696ee795659dcb24dc5eeda68ba931c55f9c9b5ebe2139cc7d6d2b9",
+      "bytes": 276339
+    },
+    {
+      "old": "room/现代轻奢/bed-both.png",
+      "sha256": "ecfe8ecd0dec482928c499aa0b92f232541be8cc60d9437efeb7b025ebc302da",
+      "bytes": 285074
+    },
+    {
+      "old": "room/欧式复古奢华/sofa-nap-together.webp",
+      "sha256": "8103ce87a9041a6d40fe3b52bcfb5ffc8ae8bc1ea119c28faa5b9222d8cbbc60",
+      "bytes": 349826
+    },
+    {
+      "old": "room/欧式复古奢华/bed-ink.png",
+      "sha256": "76ff1a57649a0dab2fcaa296a154924bdb5d368182fa8bf8dbd0e1bd9dedd0cc",
+      "bytes": 236997
+    },
+    {
+      "old": "room/欧式复古奢华/bed-peach.png",
+      "sha256": "0300ca220256acd843a3444821015fed9d00eb1c474e96ec99b74a5168253a11",
+      "bytes": 233492
+    },
+    {
+      "old": "room/欧式复古奢华/bed-both.png",
+      "sha256": "94180dc760e71209f554c69afaa176144cde1b41dc4d9e9588b0c6f5207ace2c",
+      "bytes": 238931
+    }
+  ],
+  "shoulder_revision": {
+    "previous": [
+      {
+        "old": "room/现代轻奢/bed-ink.png",
+        "sha256": "d8d58a6fde2d55bcdc7d5af33fe2e50979ad8e27d73d293cb96bc21138951732",
+        "bytes": 305448
+      },
+      {
+        "old": "room/现代轻奢/bed-peach.png",
+        "sha256": "402ffadba0f7cfce7224b05f3db684b31a70333fbc4b639eff840806c52ff0b2",
+        "bytes": 305713
+      },
+      {
+        "old": "room/现代轻奢/bed-both.png",
+        "sha256": "6aad237c2ff83eb010d1de8e3a0d793e9720bd290bc6b16fbab469cece97db49",
+        "bytes": 315539
+      },
+      {
+        "old": "people/双人/2号/sofa-nap-together.webp",
+        "sha256": "466424850f4e2547d165268f32e24845379a7ef7f7f74ef099e40acd8709d2fa",
+        "bytes": 290624
+      },
+      {
+        "old": "people/双人/2号/sofa-nap-together-breath.webp",
+        "sha256": "b6bb36d2dddef2de529b75d4a7c40194a020446e7ceb7d2aa9728bee1fb2bc83",
+        "bytes": 282058
+      },
+      {
+        "old": "room/欧式复古奢华/bed-ink.png",
+        "sha256": "22bf5ea26710ff002949e426b164b3ad84655c27c905eebfb896b72a63799d1c",
+        "bytes": 269651
+      },
+      {
+        "old": "room/欧式复古奢华/bed-peach.png",
+        "sha256": "35bea7b2804efa4654290683d32642e1bf3d15f6cbb00222c70a931b195e32f0",
+        "bytes": 263983
+      },
+      {
+        "old": "room/欧式复古奢华/bed-both.png",
+        "sha256": "cd43b6492a8eb01dcf7fc2fbdb20a21bc22b93693f5e5beea4cda799d3c102bc",
+        "bytes": 271217
+      },
+      {
+        "old": "people/双人/3号/sofa-nap-together.webp",
+        "sha256": "e8254ae318f7c1067316203e64eae23eb7e7f56c2cee6495c3629e3483ae9c57",
+        "bytes": 149670
+      },
+      {
+        "old": "people/双人/3号/sofa-nap-together-breath.webp",
+        "sha256": "50975ec1ce86ffd0df30a034f4d9db2f44b1c71f71703dca43432d9ea733fc41",
+        "bytes": 381930
+      }
+    ],
+    "changed_assets": [
+      {
+        "path": "public/paint/room/现代轻奢/bed-ink.png",
+        "sha256": "96abdc9d90ec6080c34a15da15ceac94f73b1188c1b8badf8e9d8ee5c1bd8ec0",
+        "theme": "modern",
+        "asset": "bed-ink.png"
+      },
+      {
+        "path": "public/paint/room/现代轻奢/bed-peach.png",
+        "sha256": "e93a1126b13857cd7901dc980a7a21bd5aea570878db4f2b24489a685627c668",
+        "theme": "modern",
+        "asset": "bed-peach.png"
+      },
+      {
+        "path": "public/paint/room/现代轻奢/bed-both.png",
+        "sha256": "3eb71fb351647d2e1fc36cc038fc86b250e5ee8f38e7bc65aec6910ac0687eaf",
+        "theme": "modern",
+        "asset": "bed-both.png"
+      },
+      {
+        "path": "public/paint/people/双人/2号/sofa-nap-together.webp",
+        "sha256": "f80ffc07a2feea9123635d10c7b675eac420e2651eeb15636ed0fe1ccbb4b416",
+        "theme": "modern",
+        "asset": "sofa-nap-together.webp"
+      },
+      {
+        "path": "public/paint/people/双人/2号/sofa-nap-together-breath.webp",
+        "sha256": "559cfb179519dbf52698d31c90169c9599bfd1a6dc003fbdd70fb1fff942e311",
+        "theme": "modern",
+        "asset": "sofa-nap-together-breath.webp"
+      },
+      {
+        "path": "public/paint/room/欧式复古奢华/bed-ink.png",
+        "sha256": "c412d4f9940fb1984a70aa90cc2b059e5ab38b27e0345de853c455d59e417814",
+        "theme": "vintage",
+        "asset": "bed-ink.png"
+      },
+      {
+        "path": "public/paint/room/欧式复古奢华/bed-peach.png",
+        "sha256": "f05c1faeb9cd82500e59caa82f431f6b484ae136ba054b4c205face8a76a3dab",
+        "theme": "vintage",
+        "asset": "bed-peach.png"
+      },
+      {
+        "path": "public/paint/room/欧式复古奢华/bed-both.png",
+        "sha256": "842150b1bba1fc85afe329fe1ea4d97eda6e62ad28050636de3012ddc07190bd",
+        "theme": "vintage",
+        "asset": "bed-both.png"
+      },
+      {
+        "path": "public/paint/people/双人/3号/sofa-nap-together.webp",
+        "sha256": "cf69e0acf2fd69523312607737459ba4ae4cd97c5df9d1dc5fac21b7308ea6c0",
+        "theme": "vintage",
+        "asset": "sofa-nap-together.webp"
+      },
+      {
+        "path": "public/paint/people/双人/3号/sofa-nap-together-breath.webp",
+        "sha256": "81ef0742e162cb6ebc3f9c3521af848104f96349a122119fa98010d611902afe",
+        "theme": "vintage",
+        "asset": "sofa-nap-together-breath.webp"
+      }
+    ]
+  },
+  "vintage_lean_revision": {
+    "previous": [
+      {
+        "old": "people/双人/3号/sofa-nap-together.webp",
+        "sha256": "cf69e0acf2fd69523312607737459ba4ae4cd97c5df9d1dc5fac21b7308ea6c0"
+      },
+      {
+        "old": "people/双人/3号/sofa-nap-together-breath.webp",
+        "sha256": "81ef0742e162cb6ebc3f9c3521af848104f96349a122119fa98010d611902afe"
+      }
+    ]
+  }
+}

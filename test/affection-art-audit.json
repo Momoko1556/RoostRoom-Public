@@ -1,0 +1,3802 @@
+{
+  "visualReview": {
+    "hug": {
+      "classic-peach__classic-ink": "passed",
+      "classic-peach__modern-ink": "passed",
+      "modern-peach__classic-ink": "passed",
+      "vintage-peach__classic-ink": "passed",
+      "modern-peach__modern-peach": "passed",
+      "classic-ink__classic-ink": "passed",
+      "classic-peach__vintage-ink": "passed",
+      "modern-peach__modern-ink": "passed",
+      "classic-peach__classic-peach": "passed",
+      "classic-ink__modern-ink": "passed",
+      "vintage-peach__modern-ink": "passed",
+      "classic-ink__vintage-ink": "passed",
+      "classic-peach__modern-peach": "passed",
+      "modern-peach__vintage-ink": "passed",
+      "vintage-peach__vintage-ink": "passed",
+      "classic-peach__vintage-peach": "passed",
+      "modern-ink__modern-ink": "passed",
+      "modern-ink__vintage-ink": "passed",
+      "modern-peach__vintage-peach": "passed",
+      "vintage-ink__vintage-ink": "passed",
+      "vintage-peach__vintage-peach": "passed"
+    },
+    "kiss": {
+      "classic-peach__classic-ink": "passed",
+      "classic-peach__modern-ink": "passed",
+      "modern-peach__classic-ink": "passed",
+      "modern-peach__modern-ink": "passed",
+      "modern-peach__vintage-ink": "passed",
+      "vintage-peach__classic-ink": "passed",
+      "vintage-peach__modern-ink": "passed",
+      "vintage-peach__vintage-ink": "passed",
+      "classic-peach__vintage-ink": "passed"
+    },
+    "lift": {
+      "classic-peach__classic-ink": "passed",
+      "classic-peach__modern-ink": "passed",
+      "classic-peach__vintage-ink": "passed",
+      "modern-peach__classic-ink": "passed",
+      "modern-peach__modern-ink": "passed",
+      "modern-peach__vintage-ink": "passed",
+      "vintage-peach__classic-ink": "passed",
+      "vintage-peach__modern-ink": "passed",
+      "vintage-peach__vintage-ink": "passed"
+    }
+  },
+  "structuralFacts": {
+    "hug-mixed--classic-peach__classic-ink": {
+      "hash": "45d575a68ba675196c1bc259f2ccc50b9e4918b1ff32d6292f8901b7e8202a98",
+      "expectedHashVerified": true,
+      "dims": [
+        1756,
+        599
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          14,
+          432,
+          593
+        ],
+        [
+          70,
+          13,
+          404,
+          593
+        ],
+        [
+          69,
+          7,
+          401,
+          593
+        ],
+        [
+          25,
+          6,
+          409,
+          593
+        ]
+      ],
+      "footprintsBottom20": [
+        2564,
+        2357,
+        2439,
+        2278
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--classic-peach__modern-ink": {
+      "hash": "e17a61ab18d41dbced41cbd0ff9ca3edfb46932ff0d271fe4fc6af23cc25a99e",
+      "expectedHashVerified": true,
+      "dims": [
+        1928,
+        590
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          16,
+          475,
+          584
+        ],
+        [
+          35,
+          15,
+          389,
+          584
+        ],
+        [
+          38,
+          8,
+          393,
+          584
+        ],
+        [
+          22,
+          6,
+          429,
+          584
+        ]
+      ],
+      "footprintsBottom20": [
+        2356,
+        2304,
+        2319,
+        2629
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--modern-peach__classic-ink": {
+      "hash": "ce58a42c991e0a576d37926cb24a563e7508b78f5bc843e8cea0ed87f61aba29",
+      "expectedHashVerified": true,
+      "dims": [
+        1864,
+        635
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          7,
+          11,
+          460,
+          629
+        ],
+        [
+          58,
+          6,
+          387,
+          629
+        ],
+        [
+          57,
+          6,
+          385,
+          629
+        ],
+        [
+          37,
+          9,
+          435,
+          629
+        ]
+      ],
+      "footprintsBottom20": [
+        2314,
+        2207,
+        2113,
+        2509
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--vintage-peach__classic-ink": {
+      "hash": "3cd9bbc0b8aa4902ce5151aa013bfe7cf0b056f1864fd4b9f50c0ba5149b05f0",
+      "expectedHashVerified": true,
+      "dims": [
+        1952,
+        623
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          7,
+          18,
+          482,
+          617
+        ],
+        [
+          52,
+          14,
+          420,
+          617
+        ],
+        [
+          53,
+          6,
+          412,
+          617
+        ],
+        [
+          42,
+          7,
+          454,
+          617
+        ]
+      ],
+      "footprintsBottom20": [
+        2282,
+        2119,
+        2204,
+        2281
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/vintage-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--classic-peach__vintage-ink": {
+      "hash": "a733b37dc75351e17b4f621659068b99162d7a4b2546a9f74ee4a7d882d16708",
+      "expectedHashVerified": true,
+      "dims": [
+        1924,
+        617
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          14,
+          475,
+          611
+        ],
+        [
+          44,
+          10,
+          402,
+          611
+        ],
+        [
+          48,
+          6,
+          407,
+          611
+        ],
+        [
+          26,
+          6,
+          461,
+          611
+        ]
+      ],
+      "footprintsBottom20": [
+        1900,
+        1944,
+        2005,
+        2110
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--modern-peach__modern-ink": {
+      "hash": "9c51ecc08cd20d46e67455c63e65595a56ef739a913364dd53f2d8e83fe61efd",
+      "expectedHashVerified": true,
+      "dims": [
+        1924,
+        617
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          15,
+          474,
+          611
+        ],
+        [
+          31,
+          6,
+          404,
+          611
+        ],
+        [
+          30,
+          9,
+          393,
+          611
+        ],
+        [
+          29,
+          8,
+          441,
+          611
+        ]
+      ],
+      "footprintsBottom20": [
+        2354,
+        2389,
+        2277,
+        2156
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--vintage-peach__modern-ink": {
+      "hash": "4181c7a91bb058c0714b0505143a7ea5ec9add431fa8c0decdd7752a8eef9976",
+      "expectedHashVerified": true,
+      "dims": [
+        1884,
+        624
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          7,
+          465,
+          618
+        ],
+        [
+          86,
+          6,
+          435,
+          618
+        ],
+        [
+          71,
+          6,
+          424,
+          618
+        ],
+        [
+          41,
+          7,
+          440,
+          618
+        ]
+      ],
+      "footprintsBottom20": [
+        2616,
+        2613,
+        2427,
+        2437
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/vintage-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--modern-peach__vintage-ink": {
+      "hash": "acc34126ce2e7e0b787d27047ce360a3fab03834e6dcdc38ee9699e2c8e063d6",
+      "expectedHashVerified": true,
+      "dims": [
+        1936,
+        622
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          7,
+          13,
+          478,
+          616
+        ],
+        [
+          80,
+          13,
+          426,
+          616
+        ],
+        [
+          89,
+          9,
+          406,
+          616
+        ],
+        [
+          21,
+          6,
+          445,
+          616
+        ]
+      ],
+      "footprintsBottom20": [
+        2173,
+        2259,
+        2245,
+        2299
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-mixed--vintage-peach__vintage-ink": {
+      "hash": "46d121ff18eea2bc49173e7e4db565e1755a9dc76ab53fa87b1fd351fe85b4ce",
+      "expectedHashVerified": true,
+      "dims": [
+        2132,
+        617
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          11,
+          526,
+          611
+        ],
+        [
+          96,
+          9,
+          464,
+          611
+        ],
+        [
+          92,
+          6,
+          444,
+          611
+        ],
+        [
+          44,
+          10,
+          478,
+          611
+        ]
+      ],
+      "footprintsBottom20": [
+        2228,
+        1885,
+        1991,
+        2219
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/vintage-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--modern-peach__modern-peach": {
+      "hash": "ddf92994608ae6a7666be503672e07ecfa088337acef35701e448da4b8f16b79",
+      "expectedHashVerified": true,
+      "dims": [
+        2544,
+        643
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          98,
+          20,
+          557,
+          623
+        ],
+        [
+          129,
+          18,
+          532,
+          623
+        ],
+        [
+          130,
+          18,
+          522,
+          623
+        ],
+        [
+          105,
+          20,
+          550,
+          623
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-peach__modern-peach.webp",
+      "localHashVerified": true
+    },
+    "hug-same--classic-ink__classic-ink": {
+      "hash": "ac65027b5683976d90cec6413db260818fde984faecb31c9f549afb4040df930",
+      "expectedHashVerified": true,
+      "dims": [
+        2568,
+        639
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          120,
+          24,
+          535,
+          603
+        ],
+        [
+          141,
+          24,
+          523,
+          603
+        ],
+        [
+          152,
+          16,
+          510,
+          603
+        ],
+        [
+          118,
+          18,
+          531,
+          603
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-ink__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--classic-peach__classic-peach": {
+      "hash": "31e33db1c238c46aa6f14de2a30e9fefa583e438cbcd2adc6c65c97078f9c78b",
+      "expectedHashVerified": true,
+      "dims": [
+        2576,
+        640
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          65,
+          18,
+          588,
+          614
+        ],
+        [
+          100,
+          19,
+          562,
+          614
+        ],
+        [
+          114,
+          20,
+          539,
+          614
+        ],
+        [
+          62,
+          18,
+          581,
+          614
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-peach__classic-peach.webp",
+      "localHashVerified": true
+    },
+    "hug-same--classic-ink__modern-ink": {
+      "hash": "03c100deb35604e2b772734715465a21d21f79f9dc3b18999be116947c2fd694",
+      "expectedHashVerified": true,
+      "dims": [
+        2608,
+        642
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          118,
+          22,
+          550,
+          616
+        ],
+        [
+          147,
+          27,
+          548,
+          616
+        ],
+        [
+          154,
+          27,
+          525,
+          616
+        ],
+        [
+          111,
+          27,
+          556,
+          616
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-ink__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--classic-ink__vintage-ink": {
+      "hash": "d7060058a6367cf37c442a30a0f0fd0102396b43514a9f06bbc1ecbf034deec0",
+      "expectedHashVerified": true,
+      "dims": [
+        2656,
+        639
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          106,
+          16,
+          554,
+          603
+        ],
+        [
+          148,
+          17,
+          552,
+          603
+        ],
+        [
+          159,
+          18,
+          532,
+          603
+        ],
+        [
+          121,
+          21,
+          539,
+          603
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-ink__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--classic-peach__modern-peach": {
+      "hash": "0e03cbff13adafa926524b22256dc4951a0930c2aa43fa29c8ef1bf0234964d1",
+      "expectedHashVerified": true,
+      "dims": [
+        2616,
+        641
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          83,
+          22,
+          569,
+          615
+        ],
+        [
+          124,
+          22,
+          545,
+          615
+        ],
+        [
+          150,
+          23,
+          528,
+          615
+        ],
+        [
+          94,
+          23,
+          560,
+          615
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-peach__modern-peach.webp",
+      "localHashVerified": true
+    },
+    "hug-same--classic-peach__vintage-peach": {
+      "hash": "c62ebcc952614cf5cf07955afbd03418938308473f4064d4c75a54a4915ea4a4",
+      "expectedHashVerified": true,
+      "dims": [
+        2628,
+        642
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          87,
+          17,
+          568,
+          618
+        ],
+        [
+          124,
+          19,
+          540,
+          618
+        ],
+        [
+          143,
+          17,
+          517,
+          618
+        ],
+        [
+          78,
+          17,
+          559,
+          618
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/classic-peach__vintage-peach.webp",
+      "localHashVerified": true
+    },
+    "hug-same--modern-ink__modern-ink": {
+      "hash": "1bd7afde422452ce82943c356cd55718242ab958f20b77a5e0cec30ee659f6e0",
+      "expectedHashVerified": true,
+      "dims": [
+        2572,
+        639
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          113,
+          15,
+          529,
+          619
+        ],
+        [
+          124,
+          15,
+          530,
+          619
+        ],
+        [
+          131,
+          18,
+          513,
+          619
+        ],
+        [
+          122,
+          19,
+          527,
+          619
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-ink__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--modern-ink__vintage-ink": {
+      "hash": "57ac9f7f52fa77d01b917aa465433031694f67ddcfd1062fda3f10f879649290",
+      "expectedHashVerified": true,
+      "dims": [
+        2612,
+        650
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          100,
+          28,
+          561,
+          617
+        ],
+        [
+          151,
+          27,
+          535,
+          617
+        ],
+        [
+          146,
+          24,
+          514,
+          617
+        ],
+        [
+          109,
+          28,
+          545,
+          617
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-ink__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--modern-peach__vintage-peach": {
+      "hash": "f1a27db9c7504d0cac0d1a405db971140a4183a3cd07a675b0f1b0b37de23144",
+      "expectedHashVerified": true,
+      "dims": [
+        2624,
+        639
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          94,
+          17,
+          550,
+          614
+        ],
+        [
+          138,
+          22,
+          537,
+          614
+        ],
+        [
+          144,
+          24,
+          527,
+          614
+        ],
+        [
+          97,
+          20,
+          536,
+          614
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/modern-peach__vintage-peach.webp",
+      "localHashVerified": true
+    },
+    "hug-same--vintage-ink__vintage-ink": {
+      "hash": "605bdd57ac63e836fadf0bfa6f362463dd95399b74cef0b278fb51c5af494e2b",
+      "expectedHashVerified": true,
+      "dims": [
+        2612,
+        648
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          88,
+          35,
+          578,
+          616
+        ],
+        [
+          152,
+          35,
+          545,
+          616
+        ],
+        [
+          153,
+          27,
+          531,
+          616
+        ],
+        [
+          114,
+          28,
+          558,
+          616
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/vintage-ink__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "hug-same--vintage-peach__vintage-peach": {
+      "hash": "c4dc97911267267a25da8c7b4f9a6f953cb856b6f00937f255761abd4bc1a918",
+      "expectedHashVerified": true,
+      "dims": [
+        2556,
+        639
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          66,
+          20,
+          575,
+          616
+        ],
+        [
+          114,
+          22,
+          540,
+          616
+        ],
+        [
+          122,
+          19,
+          523,
+          616
+        ],
+        [
+          94,
+          21,
+          548,
+          616
+        ]
+      ],
+      "footprintsBottom20": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/hug/vintage-peach__vintage-peach.webp",
+      "localHashVerified": true
+    },
+    "kiss--classic-peach__classic-ink": {
+      "hash": "22fd0c9b98c96bfb36512df126d719cb30e4d0bbc12a324107f78b4767813a94",
+      "expectedHashVerified": true,
+      "dims": [
+        1976,
+        637
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          20,
+          13,
+          484,
+          627
+        ],
+        [
+          25,
+          13,
+          459,
+          627
+        ],
+        [
+          40,
+          11,
+          438,
+          626
+        ],
+        [
+          10,
+          11,
+          472,
+          626
+        ]
+      ],
+      "footprintsBottom20": [
+        1355,
+        1565,
+        1454,
+        1550
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/classic-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--classic-peach__modern-ink": {
+      "hash": "c067cc4fe05f5c7c5598a0f003e41eb0a8d4a7977311a260611473bc853d90ca",
+      "expectedHashVerified": true,
+      "dims": [
+        2032,
+        652
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          11,
+          13,
+          492,
+          641
+        ],
+        [
+          25,
+          11,
+          482,
+          641
+        ],
+        [
+          28,
+          12,
+          470,
+          641
+        ],
+        [
+          19,
+          11,
+          497,
+          642
+        ]
+      ],
+      "footprintsBottom20": [
+        1315,
+        1355,
+        1317,
+        1520
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/classic-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--classic-peach__vintage-ink": {
+      "hash": "b2476277b0f3e20b789bf4041bb1eade9bf2827ae61c5e9902e38f6cf8d84834",
+      "expectedHashVerified": true,
+      "dims": [
+        1928,
+        600
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          13,
+          11,
+          466,
+          589
+        ],
+        [
+          12,
+          11,
+          468,
+          589
+        ],
+        [
+          27,
+          16,
+          453,
+          590
+        ],
+        [
+          10,
+          12,
+          471,
+          590
+        ]
+      ],
+      "footprintsBottom20": [
+        960,
+        878,
+        1154,
+        1082
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/classic-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--modern-peach__classic-ink": {
+      "hash": "5212316c2ae6d494fdde000cdd5da4e88724e5c6dd0048439f9195692275ec2e",
+      "expectedHashVerified": true,
+      "dims": [
+        1840,
+        641
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          12,
+          11,
+          448,
+          631
+        ],
+        [
+          28,
+          12,
+          438,
+          631
+        ],
+        [
+          35,
+          13,
+          410,
+          630
+        ],
+        [
+          14,
+          10,
+          448,
+          630
+        ]
+      ],
+      "footprintsBottom20": [
+        1466,
+        1512,
+        1498,
+        1435
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/modern-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--modern-peach__modern-ink": {
+      "hash": "bc665dd0eb9ff76a13805f1db92a7170eb3fe5bf8e06294facf434f386842062",
+      "expectedHashVerified": true,
+      "dims": [
+        1816,
+        634
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          11,
+          13,
+          440,
+          623
+        ],
+        [
+          21,
+          10,
+          427,
+          623
+        ],
+        [
+          33,
+          13,
+          413,
+          624
+        ],
+        [
+          15,
+          13,
+          443,
+          624
+        ]
+      ],
+      "footprintsBottom20": [
+        1201,
+        1190,
+        1151,
+        1338
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/modern-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--modern-peach__vintage-ink": {
+      "hash": "aa188c178b99092327d8603c10b2d9905ac4031f42489d11b90d3fa9e9ce09fd",
+      "expectedHashVerified": true,
+      "dims": [
+        2000,
+        653
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          16,
+          12,
+          480,
+          642
+        ],
+        [
+          17,
+          12,
+          488,
+          643
+        ],
+        [
+          34,
+          15,
+          463,
+          642
+        ],
+        [
+          10,
+          11,
+          489,
+          642
+        ]
+      ],
+      "footprintsBottom20": [
+        1125,
+        1104,
+        1067,
+        1083
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/modern-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--vintage-peach__classic-ink": {
+      "hash": "a00e1ea27dcf35888493960c23ec8ec3d8faa05e87d48fad8b07e18502c36e57",
+      "expectedHashVerified": true,
+      "dims": [
+        1900,
+        650
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          11,
+          11,
+          458,
+          640
+        ],
+        [
+          12,
+          11,
+          441,
+          640
+        ],
+        [
+          12,
+          15,
+          426,
+          640
+        ],
+        [
+          12,
+          12,
+          464,
+          640
+        ]
+      ],
+      "footprintsBottom20": [
+        1711,
+        1656,
+        1728,
+        1716
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/vintage-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--vintage-peach__modern-ink": {
+      "hash": "d696842193980fa7e8ce6a7c85fbe5258619a0bcf7598fe202d7603fdbacf44d",
+      "expectedHashVerified": true,
+      "dims": [
+        1880,
+        631
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          16,
+          11,
+          459,
+          621
+        ],
+        [
+          17,
+          14,
+          443,
+          621
+        ],
+        [
+          16,
+          15,
+          421,
+          620
+        ],
+        [
+          10,
+          13,
+          451,
+          620
+        ]
+      ],
+      "footprintsBottom20": [
+        1483,
+        1469,
+        1470,
+        1471
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/vintage-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "kiss--vintage-peach__vintage-ink": {
+      "hash": "e970268de377f7c15e04c1c40f952dfad4b4ffe3e47a0668ae965bd786ca0812",
+      "expectedHashVerified": true,
+      "dims": [
+        1996,
+        637
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          40,
+          10,
+          488,
+          627
+        ],
+        [
+          33,
+          10,
+          478,
+          627
+        ],
+        [
+          21,
+          13,
+          471,
+          627
+        ],
+        [
+          11,
+          13,
+          476,
+          627
+        ]
+      ],
+      "footprintsBottom20": [
+        1661,
+        1511,
+        1614,
+        1618
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/kiss/vintage-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--classic-peach__classic-ink": {
+      "hash": "9f73facd85cb274ba0b7a0bb5c4bb3a5786796a870452a302f88a1ad64450de8",
+      "expectedHashVerified": true,
+      "dims": [
+        1640,
+        622
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          8,
+          57,
+          381,
+          616
+        ],
+        [
+          11,
+          54,
+          395,
+          616
+        ],
+        [
+          13,
+          6,
+          403,
+          616
+        ],
+        [
+          7,
+          57,
+          392,
+          616
+        ]
+      ],
+      "footprintsBottom20": [
+        1971,
+        1150,
+        1249,
+        1222
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/classic-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--classic-peach__modern-ink": {
+      "hash": "f2e05100976a36eec204254069b3350a3a4044ff5b1fba2d5fbc87ffb848f09e",
+      "expectedHashVerified": true,
+      "dims": [
+        1712,
+        612
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          7,
+          61,
+          410,
+          606
+        ],
+        [
+          14,
+          41,
+          418,
+          606
+        ],
+        [
+          17,
+          6,
+          422,
+          606
+        ],
+        [
+          10,
+          48,
+          417,
+          606
+        ]
+      ],
+      "footprintsBottom20": [
+        1712,
+        1104,
+        1143,
+        1170
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/classic-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--classic-peach__vintage-ink": {
+      "hash": "81b407f51c8ef8801f69df9e98d841b350a48d40d8d38b8265109addd6933162",
+      "expectedHashVerified": true,
+      "dims": [
+        1744,
+        620
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          55,
+          410,
+          614
+        ],
+        [
+          20,
+          50,
+          415,
+          614
+        ],
+        [
+          23,
+          6,
+          430,
+          614
+        ],
+        [
+          12,
+          48,
+          427,
+          614
+        ]
+      ],
+      "footprintsBottom20": [
+        1747,
+        1049,
+        1099,
+        1105
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/classic-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--modern-peach__classic-ink": {
+      "hash": "1f59ca059f820e46ec9b54ac8afd31844c5cf63111c5dbcc4d8a7f86bdb3e69f",
+      "expectedHashVerified": true,
+      "dims": [
+        1700,
+        629
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          9,
+          41,
+          408,
+          623
+        ],
+        [
+          14,
+          38,
+          415,
+          623
+        ],
+        [
+          12,
+          6,
+          419,
+          623
+        ],
+        [
+          6,
+          44,
+          412,
+          623
+        ]
+      ],
+      "footprintsBottom20": [
+        1753,
+        1155,
+        1220,
+        1226
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/modern-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--modern-peach__modern-ink": {
+      "hash": "0a04f0404a151d7ea322a81db52b68994a76e0154aab4c9609206a822af2aa52",
+      "expectedHashVerified": true,
+      "dims": [
+        1680,
+        627
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          40,
+          388,
+          621
+        ],
+        [
+          16,
+          34,
+          408,
+          621
+        ],
+        [
+          15,
+          6,
+          411,
+          621
+        ],
+        [
+          9,
+          43,
+          414,
+          621
+        ]
+      ],
+      "footprintsBottom20": [
+        1679,
+        1096,
+        1231,
+        1190
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/modern-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--modern-peach__vintage-ink": {
+      "hash": "bd28698c92e058f4276223bc13a95359c59b579d92668f23888b2272e54e4f67",
+      "expectedHashVerified": true,
+      "dims": [
+        1732,
+        654
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          64,
+          417,
+          648
+        ],
+        [
+          20,
+          65,
+          418,
+          648
+        ],
+        [
+          35,
+          6,
+          426,
+          648
+        ],
+        [
+          17,
+          66,
+          426,
+          648
+        ]
+      ],
+      "footprintsBottom20": [
+        1906,
+        1187,
+        1224,
+        1199
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/modern-peach__vintage-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--vintage-peach__classic-ink": {
+      "hash": "b4ccfbb0dde699740e49b5727aff831e3dcaa92b9ef40e8afec03c366febc2c1",
+      "expectedHashVerified": true,
+      "dims": [
+        1648,
+        618
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          14,
+          73,
+          390,
+          612
+        ],
+        [
+          18,
+          41,
+          403,
+          612
+        ],
+        [
+          25,
+          6,
+          405,
+          612
+        ],
+        [
+          6,
+          61,
+          401,
+          612
+        ]
+      ],
+      "footprintsBottom20": [
+        1868,
+        1218,
+        1172,
+        1214
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/vintage-peach__classic-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--vintage-peach__modern-ink": {
+      "hash": "41c0c772b4947e9771129ccf525bf7bedd9516b4a4f196b8847fa805c511971b",
+      "expectedHashVerified": true,
+      "dims": [
+        1748,
+        620
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          7,
+          68,
+          413,
+          614
+        ],
+        [
+          13,
+          39,
+          425,
+          614
+        ],
+        [
+          16,
+          6,
+          430,
+          614
+        ],
+        [
+          6,
+          50,
+          422,
+          614
+        ]
+      ],
+      "footprintsBottom20": [
+        1715,
+        1055,
+        1065,
+        1051
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/vintage-peach__modern-ink.webp",
+      "localHashVerified": true
+    },
+    "lift--vintage-peach__vintage-ink": {
+      "hash": "6c43b1adfc8e500faf5ee2300c343d49179dec310f89dd7c465d4e42a14aa39b",
+      "expectedHashVerified": true,
+      "dims": [
+        1668,
+        597
+      ],
+      "uniqueFrames": 4,
+      "alphaCorners": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "opaqueEdges": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "boxes": [
+        [
+          6,
+          71,
+          392,
+          591
+        ],
+        [
+          18,
+          48,
+          403,
+          591
+        ],
+        [
+          20,
+          6,
+          411,
+          591
+        ],
+        [
+          12,
+          60,
+          396,
+          591
+        ]
+      ],
+      "footprintsBottom20": [
+        1823,
+        1176,
+        1160,
+        1135
+      ],
+      "structuralPass": true,
+      "file": "public/paint/people/双人/lift/vintage-peach__vintage-ink.webp",
+      "localHashVerified": true
+    }
+  },
+  "summary": {
+    "strips": 39,
+    "uniqueAuthoredFrames": 156,
+    "allStructuralPassed": true,
+    "allVisualPassed": true,
+    "localRuntimeHashVerified": 39
+  }
+}

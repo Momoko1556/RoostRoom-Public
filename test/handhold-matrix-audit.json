@@ -1,0 +1,683 @@
+{
+  "newPairs": {
+    "classic-ink__classic-ink": {
+      "width": 1868,
+      "height": 622,
+      "leftFoot": 115.0,
+      "rightFoot": 365.0,
+      "sole": 617,
+      "artHeight": 611.5,
+      "heightDrift": [
+        0.16,
+        0.16
+      ],
+      "headDrift": [
+        0.93,
+        0.47
+      ],
+      "gapDrift": 0.4,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.0,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "837d45f9bac634a9c2e99a69dee65c10dac145fe0b2f1e6b5ff38a14c5d6d24d",
+      "atlasSha256": "2bb98c810025fbc207e1dc092612f7cba4a50985baa22323e51a0204ecb51857",
+      "reviewFlag": false,
+      "webpSha256": "49fcd17d5d22b2de67a40d6debd1a0892e6bd28a564a49ddf4f60589b11fde6e",
+      "orientation": "canonical"
+    },
+    "classic-ink__modern-ink": {
+      "width": 1948,
+      "height": 652,
+      "leftFoot": 125.5,
+      "rightFoot": 374.0,
+      "sole": 647,
+      "artHeight": 641.0,
+      "heightDrift": [
+        0.0,
+        0.16
+      ],
+      "headDrift": [
+        0.82,
+        0.43
+      ],
+      "gapDrift": 0.6,
+      "alignPixels": 0.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.994,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "d309d95f58b42445304113df6a6b9dd1ab1abfdf216f7233c9c045a0f39638ce",
+      "atlasSha256": "4d57c1faf290706536a42aeeb7d9ca0ae0a0f827902bf540f537b9ff7bf53296",
+      "reviewFlag": false,
+      "webpSha256": "14a2a7f4287f3831ed13fce00aa80fbffd9605bd74da083492ee7dfa013d85b4",
+      "orientation": "reversed"
+    },
+    "classic-ink__vintage-ink": {
+      "width": 1936,
+      "height": 664,
+      "leftFoot": 128.0,
+      "rightFoot": 373.25,
+      "sole": 659,
+      "artHeight": 653.0,
+      "heightDrift": [
+        0.15,
+        0.0
+      ],
+      "headDrift": [
+        0.0,
+        0.44
+      ],
+      "gapDrift": 0.41,
+      "alignPixels": 0.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.998,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "2c9112cf835bd47640c287ecffd104a3d5d679bf3e9a8efd90dceb0705fbcdff",
+      "atlasSha256": "5b5ab2525cb7fdaa70f6bdcbcd0f4cd22fdb7196d57c66464c23ec39f25c338a",
+      "reviewFlag": false,
+      "webpSha256": "48a4b48a8ea203146733fa83ec23d1315491ef349f5a26c27171064fca68a7a6",
+      "orientation": "canonical"
+    },
+    "classic-peach__classic-peach": {
+      "width": 2160,
+      "height": 625,
+      "leftFoot": 134.0,
+      "rightFoot": 405.5,
+      "sole": 620,
+      "artHeight": 615.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.42,
+        0.0
+      ],
+      "gapDrift": 0.18,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.0,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "94145b511f7467189fa545455827128d5066ae062cc08002266466ec4d685056",
+      "atlasSha256": "f9e64fe6d55f8bd8f4891cb957798b0659eb5dc19420aa471a27d87a72f78eec",
+      "reviewFlag": false,
+      "webpSha256": "b234f028788e97bb595cb422ad7f12e2c418effb466154a72b0c6f7f4f5faeec",
+      "orientation": "canonical"
+    },
+    "classic-peach__modern-ink": {
+      "width": 1988,
+      "height": 665,
+      "leftFoot": 138.5,
+      "rightFoot": 383.0,
+      "sole": 660,
+      "artHeight": 654.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.0,
+        0.44
+      ],
+      "gapDrift": 0.41,
+      "alignPixels": 0.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.953,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "9e8f7fbd1995bd02d661ff5388e00217070f7a5dad3fd674410e346364d65247",
+      "atlasSha256": "22e2953a17e0f12b3ad5445d65e45fe9d1c15035839a8b13d8daf9dc40a9f65d",
+      "reviewFlag": false,
+      "webpSha256": "bb7a133d51a495ad8efdade19f663a261294663e6002af4abafe641e7acfd195",
+      "orientation": "canonical"
+    },
+    "classic-peach__modern-peach": {
+      "width": 1984,
+      "height": 650,
+      "leftFoot": 151.5,
+      "rightFoot": 382.0,
+      "sole": 645,
+      "artHeight": 639.0,
+      "heightDrift": [
+        0.16,
+        0.16
+      ],
+      "headDrift": [
+        0.41,
+        0.45
+      ],
+      "gapDrift": 0.43,
+      "alignPixels": 1.0,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.999,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "91741f01887254bf88701301cb610ae754c96efbdfdc2471939a648ca0870a75",
+      "atlasSha256": "aea5a1a46af200bb09d04e1c2509b9307697490cd600bbbee827aadd0fb6af68",
+      "reviewFlag": false,
+      "webpSha256": "a255fca234fc001a9049e92daaa49bd5241b7d84731f290a99961e1fac66e62a",
+      "orientation": "canonical"
+    },
+    "classic-peach__vintage-ink": {
+      "width": 2020,
+      "height": 652,
+      "leftFoot": 141.5,
+      "rightFoot": 396.0,
+      "sole": 647,
+      "artHeight": 641.0,
+      "heightDrift": [
+        0.0,
+        0.16
+      ],
+      "headDrift": [
+        0.43,
+        0.0
+      ],
+      "gapDrift": 0.2,
+      "alignPixels": 0.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.963,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "f41e548d99f5e5988c5c4feba1cc02db29459903ee9cc1f3c0a4cc7abb8a6468",
+      "atlasSha256": "be93b484d0fc0a029888481c039008b6966ca88fd9a14f32490799768e214578",
+      "reviewFlag": false,
+      "webpSha256": "0977256bdd33f1763ed9d53d120ac824c995b260b4dc26d4ba02bfc3707c6744",
+      "orientation": "canonical"
+    },
+    "classic-peach__vintage-peach": {
+      "width": 2048,
+      "height": 646,
+      "leftFoot": 157.5,
+      "rightFoot": 384.5,
+      "sole": 641,
+      "artHeight": 636.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        1.23,
+        1.39
+      ],
+      "gapDrift": 0.22,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.989,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "52f637c91dedff62486b2e2a6fff70742176d57508913bf3781def92e2b84858",
+      "atlasSha256": "4ff53a41134add5f67850631af556738bc0c5d06d16e9712efb73350b9f3b0a3",
+      "reviewFlag": false,
+      "webpSha256": "4f19ec40269fe84bd0e4b8908afe43e6b4f9fc688249fc4ab6cec6b62313d8ba",
+      "orientation": "canonical"
+    },
+    "modern-ink__modern-ink": {
+      "width": 2012,
+      "height": 687,
+      "leftFoot": 130.0,
+      "rightFoot": 373.0,
+      "sole": 682,
+      "artHeight": 676.0,
+      "heightDrift": [
+        0.15,
+        0.0
+      ],
+      "headDrift": [
+        0.41,
+        0.41
+      ],
+      "gapDrift": 0.0,
+      "alignPixels": 0.0,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.0,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "b5685bcf63346e8b81a1d6d6c1d964ab2b0607e4594b1cbbcd9e71b62e45ca42",
+      "atlasSha256": "9e4f993e1fd4935839f76f2084343417ffb8dea85f90c5adf41d6265e3d7b218",
+      "reviewFlag": false,
+      "webpSha256": "245f3cb075a02b8ba20efc0f2f4483b87ad279fb1eac84be88c49a4f11680fc1",
+      "orientation": "canonical"
+    },
+    "modern-ink__vintage-ink": {
+      "width": 1932,
+      "height": 665,
+      "leftFoot": 128.5,
+      "rightFoot": 374.0,
+      "sole": 660,
+      "artHeight": 655.0,
+      "heightDrift": [
+        0.0,
+        0.15
+      ],
+      "headDrift": [
+        0.82,
+        0.44
+      ],
+      "gapDrift": 0.2,
+      "alignPixels": 0.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.006,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "52dd0d90511c38cc92b129a4b1b5fbda330dfc632fb7568b0379c3bfbdcabec6",
+      "atlasSha256": "491328f44d7864083ed6227c92e7d415bed2196a2154ee3a165bfa423c232e1a",
+      "reviewFlag": false,
+      "webpSha256": "2277639a49b8d5b7bdb1890f847e09ec0167f11891dd21e8ffd2a9753b08817e",
+      "orientation": "canonical"
+    },
+    "modern-peach__classic-ink": {
+      "width": 1984,
+      "height": 681,
+      "leftFoot": 129.0,
+      "rightFoot": 374.25,
+      "sole": 676,
+      "artHeight": 670.0,
+      "heightDrift": [
+        0.0,
+        0.15
+      ],
+      "headDrift": [
+        0.4,
+        0.84
+      ],
+      "gapDrift": 0.61,
+      "alignPixels": 1,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.943,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "4402790c78f72a5f8b828da2272e29a4a795caff7b596baabe489bdd4301f0a9",
+      "atlasSha256": "612825cc0b002bed6d01a6760f87713907274df56949d4f15f9bcf56fdd211bc",
+      "reviewFlag": false,
+      "webpSha256": "42347c3cd2e60f7a6d98085a51af25054baf08633db489317cf195ae1016fc56",
+      "orientation": "canonical"
+    },
+    "modern-peach__modern-ink": {
+      "width": 1916,
+      "height": 633,
+      "leftFoot": 136.75,
+      "rightFoot": 381.75,
+      "sole": 627,
+      "artHeight": 621.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.4,
+        0.47
+      ],
+      "gapDrift": 0.0,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.974,
+      "srcSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "3e76c2a9df795f077bcc24755db1bef6f6076b30808473a36ffde3b1f6485531",
+      "atlasSha256": "ea22fb961aedf63ca8a3955fd0a87415be548ed9ad402cb6a5c85e3604da80f6",
+      "feetPerFrame": [
+        [
+          137.0,
+          382.0,
+          627
+        ],
+        [
+          136.5,
+          381.5,
+          627
+        ],
+        [
+          137.0,
+          382.0,
+          627
+        ],
+        [
+          136.5,
+          381.5,
+          627
+        ]
+      ],
+      "reviewFlag": false,
+      "webpSha256": "ea22fb961aedf63ca8a3955fd0a87415be548ed9ad402cb6a5c85e3604da80f6",
+      "orientation": "canonical",
+      "visualReview": "mutual gaze in all four cels; no halo or clipping; grounded feet"
+    },
+    "modern-peach__modern-peach": {
+      "width": 1972,
+      "height": 666,
+      "leftFoot": 135.5,
+      "rightFoot": 360.25,
+      "sole": 661,
+      "artHeight": 656.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.42,
+        0.0
+      ],
+      "gapDrift": 0.22,
+      "alignPixels": 0.8,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.006,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "e676b101a3353316088b77f34677e99503b2f5c0a9e1fd8043e30c6e63f73511",
+      "atlasSha256": "6c78750a2f7208845772ca1a3a99f52e732bfab9fe767fe8ed7178726f00807a",
+      "reviewFlag": false,
+      "webpSha256": "61fb8a6befa6a7ee4b1bcb57238e64eb17bfb2e0da51f67c606823ba42950d77",
+      "orientation": "canonical"
+    },
+    "modern-peach__vintage-ink": {
+      "width": 1932,
+      "height": 673,
+      "leftFoot": 128.25,
+      "rightFoot": 365.25,
+      "sole": 668,
+      "artHeight": 662.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.41,
+        0.44
+      ],
+      "gapDrift": 0.21,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.95,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "e4474961698556bc5398081807c0553076f1cc8358373f254f7fface4676d960",
+      "atlasSha256": "41bfd2ab2b4541c5167cc85b6d1fdfb2da5a5eef19a14b008d3c9db76934d605",
+      "reviewFlag": false,
+      "webpSha256": "2f925e32d5ea03dd2b6b65310e3114ca3889228e48a833c9dba21ad1a0436758",
+      "orientation": "canonical"
+    },
+    "modern-peach__vintage-peach": {
+      "width": 2048,
+      "height": 666,
+      "leftFoot": 135.75,
+      "rightFoot": 376.5,
+      "sole": 661,
+      "artHeight": 656.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.8,
+        0.43
+      ],
+      "gapDrift": 0.42,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.97,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "d1ca1e2155eb53c3995eb44723771d0d54c2c95738f0c82a388aa9cc46ad9623",
+      "atlasSha256": "30dbb69635600878328809b49c72af38557b00da5b20ac0354c1aa705def7855",
+      "reviewFlag": false,
+      "webpSha256": "a750495719fdb094ccfd6064bb8c062db12b2ecfe1ea63f63833a013ee29dd53",
+      "orientation": "canonical"
+    },
+    "vintage-ink__vintage-ink": {
+      "width": 2152,
+      "height": 625,
+      "leftFoot": 130.0,
+      "rightFoot": 408.0,
+      "sole": 620,
+      "artHeight": 615.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.91,
+        0.0
+      ],
+      "gapDrift": 0.36,
+      "alignPixels": 0.5,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.0,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "2b094573a005cea4f9012fb198eddb697ba5e47b20b52d888f63f7b0fb35943d",
+      "atlasSha256": "f43048900112e54753e72be68d3f63359888d2d8b4fcbf0b778eed173db6f2e2",
+      "reviewFlag": false,
+      "webpSha256": "28a327d9de3883a1fba382bea9344cba2e5d6fe4faf4882f16d5c1020a73d0f9",
+      "orientation": "canonical"
+    },
+    "vintage-peach__classic-ink": {
+      "width": 1960,
+      "height": 665,
+      "leftFoot": 131.5,
+      "rightFoot": 366.5,
+      "sole": 660,
+      "artHeight": 654.0,
+      "heightDrift": [
+        0.0,
+        0.15
+      ],
+      "headDrift": [
+        0.43,
+        0.85
+      ],
+      "gapDrift": 0.85,
+      "alignPixels": 0.8,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.974,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "db8e7ce32f8ac21507f9e62fe1baab79e20fa0db00da4d660fdf0693beb1802c",
+      "atlasSha256": "65c370d6ee0779e1f27016f3195351638727e187d7e3d0395c62c3920ec94ea6",
+      "reviewFlag": false,
+      "webpSha256": "23baa2b44a1ac39a8bd75501a70b430462e7aab24d6542705aa742354321c189",
+      "orientation": "canonical"
+    },
+    "vintage-peach__modern-ink": {
+      "width": 1968,
+      "height": 617,
+      "leftFoot": 132.0,
+      "rightFoot": 377.75,
+      "sole": 612,
+      "artHeight": 606.0,
+      "heightDrift": [
+        0.0,
+        0.17
+      ],
+      "headDrift": [
+        0.87,
+        0.88
+      ],
+      "gapDrift": 0.61,
+      "alignPixels": 1.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.992,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "16245bb7ba21f46b5be2a1593fad858b2c6cc446c322c9fadb01c56302797005",
+      "atlasSha256": "7347cb0d85d49ee4c10445dee209e70484c8e64ac9e4c98f1fa2de085de79ce9",
+      "reviewFlag": false,
+      "webpSha256": "98e887a3ac92b8738a6b39359c58bd16543a524a6eb8702aedde37a6ac9d14c4",
+      "orientation": "canonical"
+    },
+    "vintage-peach__vintage-ink": {
+      "width": 1916,
+      "height": 594,
+      "leftFoot": 123.5,
+      "rightFoot": 372.75,
+      "sole": 588,
+      "artHeight": 581.0,
+      "heightDrift": [
+        0.18,
+        0.0
+      ],
+      "headDrift": [
+        0.47,
+        0.94
+      ],
+      "gapDrift": 0.8,
+      "alignPixels": 14.2,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.982,
+      "srcSize": [
+        1214,
+        1295
+      ],
+      "sourceSha256": "d4d967f8fe356baa980ad0c3d68b6cc4932a138d567a9f81978cb99ac2fcd235",
+      "atlasSha256": "30059cdb617eb72cc157a09315b928cd7c762f2e67aa069608f599abfd92a795",
+      "feetPerFrame": [
+        [
+          123.5,
+          373.0,
+          588
+        ],
+        [
+          124.0,
+          372.0,
+          588
+        ],
+        [
+          123.5,
+          373.0,
+          588
+        ],
+        [
+          122.5,
+          372.5,
+          588
+        ]
+      ],
+      "reviewFlag": false,
+      "webpSha256": "30059cdb617eb72cc157a09315b928cd7c762f2e67aa069608f599abfd92a795",
+      "orientation": "canonical",
+      "visualReview": "Mutual gaze in all four cels; consistent proportions and grounded feet; dark backdrop verified."
+    },
+    "vintage-peach__vintage-peach": {
+      "width": 2136,
+      "height": 635,
+      "leftFoot": 132.75,
+      "rightFoot": 401.75,
+      "sole": 630,
+      "artHeight": 625.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.44,
+        0.43
+      ],
+      "gapDrift": 0.37,
+      "alignPixels": 0.0,
+      "uniqueFrames": 4,
+      "bodyRatio": 1.0,
+      "srcSize": [
+        2172,
+        724
+      ],
+      "sourceSha256": "a3ebac0d180482ee3f58ca40fc42ed48803d20fdb65ef73c727c044b84542f8b",
+      "atlasSha256": "63608c3fb277dbdfb9a9490b2adf6d7a7aa2fbb97ee4d4d03ff78b67b29c1a4a",
+      "reviewFlag": false,
+      "webpSha256": "b2d79f594e31c8bbac8573f5ff336c7b1cb4423f0fa02a79c4775cafc2c70296",
+      "orientation": "canonical"
+    },
+    "classic-peach__classic-ink": {
+      "width": 1936,
+      "height": 628,
+      "leftFoot": 159.25,
+      "rightFoot": 372.75,
+      "sole": 622,
+      "artHeight": 616.0,
+      "heightDrift": [
+        0.0,
+        0.0
+      ],
+      "headDrift": [
+        0.0,
+        0.0
+      ],
+      "gapDrift": 0.23,
+      "alignPixels": 0.8,
+      "uniqueFrames": 4,
+      "bodyRatio": 0.945,
+      "srcSize": [
+        1199,
+        1312
+      ],
+      "sourceSha256": "1a70543ae8bb30226ac10e67bd95f62b31151cdfa21f4d8a8543ab84cd31e457",
+      "atlasSha256": "de21547eab3b1ed2cebbeb87a2bdd5fb2e31e08a5251b3b579cb6591399a68c2",
+      "feetPerFrame": [
+        [
+          159.0,
+          372.5,
+          622
+        ],
+        [
+          159.5,
+          373.0,
+          622
+        ],
+        [
+          159.0,
+          372.5,
+          622
+        ],
+        [
+          160.0,
+          373.0,
+          622
+        ]
+      ],
+      "reviewFlag": false,
+      "webpSha256": "de21547eab3b1ed2cebbeb87a2bdd5fb2e31e08a5251b3b579cb6591399a68c2",
+      "orientation": "canonical",
+      "visualReview": "Mutual gaze in all four cels; consistent proportions and grounded feet; dark backdrop verified."
+    }
+  },
+  "expectedCount": 21
+}

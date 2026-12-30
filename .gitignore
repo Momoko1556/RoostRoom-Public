@@ -1,0 +1,13 @@
+data/
+node_modules/
+.env*
+*.zip
+
+# Locally supplied music; ownership/licence not established for redistribution.
+/public/audio/Porcelain_Hours.mp3
+
+# Private cloud-relay credential and auth files (never commit).
+cloud-enrollment-v1.json
+cloud-connection-v1.json
+relay-auth-v1.json
+relay-admin.key

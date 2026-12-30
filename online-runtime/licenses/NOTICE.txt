@@ -1,0 +1,4 @@
+Bundled @heroiclabs/nakama-js 2.8.0 by Heroic Labs (Apache-2.0); see Apache-2.0.txt.
+Source: https://github.com/heroiclabs/nakama-js
+Bundled dependencies base64-arraybuffer, js-base64, whatwg-fetch: accompanying license texts.
+This bundle reuses the project's own AgentRuntimeClient and collision data; no access codes or personal data are included.

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "scope": "Classic reviewed solo/pair at exact shared sofa depth, crown and chin measured against final staged action rasters and immutable reference",
+  "worldY": 330,
+  "tolerance": 0.07,
+  "roles": {
+    "peach": {
+      "target": 55.3,
+      "solo": "paint/people/女性/1号/peach-nap.webp",
+      "paired": "paint/people/双人/1号/sofa-nap-together.webp"
+    },
+    "ink": {
+      "target": 56.6,
+      "solo": "paint/people/男性/1号/ink-nap.webp",
+      "paired": "paint/people/双人/1号/sofa-nap-together.webp"
+    }
+  },
+  "assets": {
+    "paint/people/女性/1号/peach-nap.webp": {
+      "sha256": "b3ba1d10789f901393362f6739d2aa8e5c9a7d98721c9cfa5ed48482f7c36863",
+      "canvas": [
+        256,
+        360
+      ],
+      "landmarks": {
+        "peach": {
+          "crown": [
+            108,
+            50
+          ],
+          "chin": [
+            119,
+            151
+          ]
+        }
+      }
+    },
+    "paint/people/男性/1号/ink-nap.webp": {
+      "sha256": "7acbcdfc861164dd91a4bbc9fa36f83d013209927d9590e8da46222da3119fa0",
+      "canvas": [
+        256,
+        360
+      ],
+      "landmarks": {
+        "ink": {
+          "crown": [
+            116,
+            56
+          ],
+          "chin": [
+            139,
+            151
+          ]
+        }
+      }
+    },
+    "paint/people/双人/1号/sofa-nap-together.webp": {
+      "sha256": "37f48f8167f60140b5ccdf4ed7a3d181aa568dab4615a44c080d5fc496a52330",
+      "canvas": [
+        549,
+        760
+      ],
+      "landmarks": {
+        "ink": {
+          "crown": [
+            347,
+            97
+          ],
+          "chin": [
+            391,
+            312
+          ],
+          "soleY": 753
+        },
+        "peach": {
+          "crown": [
+            211,
+            147
+          ],
+          "chin": [
+            233,
+            362
+          ],
+          "soleY": 753
+        }
+      }
+    }
+  }
+}

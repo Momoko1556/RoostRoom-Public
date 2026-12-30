@@ -1,0 +1,81 @@
+:root {
+  color-scheme: light;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  background:#38514b;
+  color:#fff8e7;
+}
+* { box-sizing:border-box; }
+body { margin:0; }
+.welcome {
+  position:relative; isolation:isolate;
+  min-height:100vh; min-height:100svh;
+  height:100dvh; overflow:hidden;
+  background:#38514b;
+}
+.cover-art {
+  position:absolute; inset:0; z-index:-2;
+  background:#38514b url("/paint/roost-cover.webp") center center / cover no-repeat;
+}
+.welcome::after {
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:radial-gradient(ellipse at 50% 42%, rgba(15,37,36,.48) 0, rgba(15,37,36,.20) 27%, transparent 60%),
+    linear-gradient(0deg,rgba(15,28,25,.10),transparent 32%);
+}
+.cover-wordmark {
+  position:absolute; left:50%; bottom:calc(50% + 55px);
+  transform:translateX(-50%); width:min(92%,620px); text-align:center;
+  text-shadow:0 2px 22px rgba(13,32,30,.85),0 1px 3px #243d38;
+}
+.cover-en { font-family:Georgia,serif; letter-spacing:.38em; padding-left:.38em; font-size:clamp(12px,1.18vw,17px); font-weight:500; margin:0 0 8px; color:#ffe9bd; }
+.cover-wordmark h1 {
+  margin:0; padding-left:.14em;
+  font-family:"Noto Serif SC","Songti SC","STSong",SimSun,Georgia,serif;
+  font-size:clamp(62px,8vw,124px); font-weight:700; line-height:1.13;
+  letter-spacing:.14em; color:#fff7df;
+}
+.cover-tagline { font-size:clamp(13px,1.35vw,18px); letter-spacing:.18em; line-height:1.6; color:#fff5de; margin:15px 0 0; }
+.home-button {
+  position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  display:inline-flex; justify-content:center; align-items:center; gap:16px;
+  min-width:214px; min-height:63px; padding:14px 24px;
+  border-radius:999px; border:1px solid #fff1c9;
+  outline:1px solid rgba(255,238,196,.48); outline-offset:5px;
+  background:linear-gradient(180deg,#fff6dc,#ecd4a0); color:#3c4f42;
+  box-shadow:0 9px 30px #14231d80, inset 0 0 0 1px #fff5df;
+  font-weight:700; font-size:22px; letter-spacing:.14em; text-decoration:none;
+  transition:box-shadow .2s,transform .2s,background .2s;
+  -webkit-tap-highlight-color:transparent;
+}
+.home-button:hover { transform:translate(-50%,-50%) scale(1.04); background:#fff7e1; box-shadow:0 12px 38px #14231da8,0 0 24px #ffe7b050; }
+.home-button:active { transform:translate(-50%,-50%) scale(.98); }
+.home-button:focus-visible { outline:3px solid #fff; outline-offset:5px; }
+@media (max-aspect-ratio: 4/5) {
+  .cover-art { background-position:75% center; }
+  .welcome::after { background:linear-gradient(180deg,rgba(15,34,31,.25),rgba(15,34,31,.45) 42%,rgba(15,34,31,.04) 73%); }
+  .cover-wordmark h1 { font-size:clamp(62px,17vw,92px); }
+  .cover-wordmark { bottom:calc(50% + 64px); }
+}
+@media (max-height:480px) and (orientation:landscape) {
+  .cover-wordmark { bottom:calc(50% + 38px); }
+  .cover-wordmark h1 { font-size:clamp(42px,12vh,66px); }
+  .cover-en { margin-bottom:2px; }
+  .cover-tagline { margin:4px 0 0; font-size:12px; }
+  .home-button { min-height:46px; min-width:170px; font-size:18px; padding:9px 20px; gap:10px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .home-button { transition:none; }
+  .home-button:hover,.home-button:active { transform:translate(-50%,-50%); }
+}
+
+/* Rounded, lightly raised lettering: the title is live text, not baked into the art. */
+.cover-wordmark h1 {
+  font-family:"YouYuan","幼圆","Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif;
+  font-weight:800; letter-spacing:.07em; padding-left:.07em;
+  -webkit-text-stroke:1.2px #fff5d8;
+  color:#fff1ce;
+  text-shadow:0 2px 0 #e3bd84,0 4px 0 #bd8b61,0 6px 0 #8e6146,0 9px 20px #192e28ac;
+}
+.cover-wordmark h1 span { display:inline-block; }
+.cover-wordmark h1 span:first-child { transform:rotate(-3deg) translateY(1px); }
+.cover-wordmark h1 span:last-child { transform:rotate(2deg); }
+.home-button { font-family:"YouYuan","幼圆","Yuanti SC","PingFang SC","Microsoft YaHei",sans-serif; -webkit-text-stroke:.35px currentColor; }

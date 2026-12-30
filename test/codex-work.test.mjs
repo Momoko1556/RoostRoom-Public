@@ -1,0 +1,55 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,rm,mkdir,writeFile,appendFile} from 'node:fs/promises';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {createWorkReader,syncWork} from '../codex-work.mjs';
+import {create,settle,view} from '../room.mjs';
+
+const id='01a29352-b200-7000-8000-000000000000';
+const record=type=>JSON.stringify({timestamp:new Date().toISOString(),ordinal:1,type:'event_msg',payload:{type}})+'\n';
+test('bound desktop lifecycle drives typing, handles partial lines, cancellation and stale sessions',async t=>{
+ const root=await mkdtemp(join(tmpdir(),'room-work-'));
+ t.after(()=>rm(root,{recursive:true,force:true}));
+ const dir=join(root,'2026','12','20');
+ await mkdir(dir,{recursive:true});
+ const file=join(dir,'rollout-test-'+id+'.jsonl');
+ const read=createWorkReader(root),s=create();
+ const refresh=async()=>{
+  const now=Date.now();
+  syncWork(s,await read(id),now);
+  return view(settle(s,now));
+ };
+ await writeFile(file,JSON.stringify({text:record('task_started')})+'\n'+record('task_started').trimEnd());
+ assert.equal((await refresh()).job,null);
+ await appendFile(file,'\n'+JSON.stringify({text:'x'.repeat(140000)})+'\n');
+ const work=await refresh();
+ assert.equal(work.activity,'working');
+ assert.equal(work.avatar,'desk');
+ assert.equal(work.avatarAction,'type');
+ assert.equal(await read(id,Date.now()+310000),'unknown');
+ await appendFile(file,record('task_complete'));
+ assert.equal((await refresh()).job.phase,'finished');
+ assert.notEqual(s.avatarAction,'type');
+ await appendFile(file,record('task_started'));
+ assert.equal((await refresh()).activity,'working');
+ await appendFile(file,record('turn_aborted'));
+ assert.equal((await refresh()).job.phase,'failed');
+ assert.notEqual(s.activity,'working');
+ assert.equal(await read(id.slice(0,-1)+'1'),null);
+ assert.equal(await read('../'),null);
+});
+test('manual bridge work takes priority and occupied desks are respected',()=>{
+ const now=Date.now(),s=create(now);
+ s.job={id:'manual',phase:'working',until:now+10000};
+ syncWork(s,'task_started',now);
+ assert.equal(s.job.id,'manual');
+ s.job=null;
+ s.player='desk';s.playerAction='desk-play';s.playerPose='resting';s.playerActionUntil=now+10000;
+ syncWork(s,'task_started',now);
+ settle(s,now);
+ assert.equal(s.avatarWaitingFor,'desk');
+ assert.notEqual(s.avatarAction,'type');
+ settle(s,now+46000);
+ assert.equal(s.job.phase,'unknown');
+});

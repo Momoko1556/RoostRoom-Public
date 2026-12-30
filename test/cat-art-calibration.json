@@ -1,0 +1,1082 @@
+{
+  "schema": 1,
+  "canvas": [
+    320,
+    360
+  ],
+  "anchor": [
+    160,
+    338
+  ],
+  "headBandMethod": "native pixels on unchanged scene projection; horizontal union of longest connected head silhouette per row 40..109 of action against standing side-reference upper band",
+  "roles": {
+    "classic-ink": {
+      "pet-cat-0": {
+        "alphaBBox": [
+          90,
+          19,
+          242,
+          338
+        ],
+        "headBandWide": 116,
+        "standingSideBand": 116,
+        "crown": [
+          162,
+          19
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          241,
+          126
+        ],
+        "file": "public/paint/people/男性/1号/ink-pet-cat-0.webp",
+        "sha256": "cfb4892596ff546f645053378485101641d5e56a5402e5c6188c1a2ac8979c5c",
+        "headHeight": 105,
+        "standingHeadHeight": 105,
+        "standingHeight": 319,
+        "headHeightRatio": 0.3292,
+        "stanceLocked": true,
+        "lockedRegions": {
+          "head": "Exact original visible face/head pixels through chin; bounded at right edge of source head so reaching arm remains visible. Complete rows 0..109 also pixel-identical.",
+          "lowerBody": {
+            "startY": 246,
+            "endYExclusive": 360,
+            "sha256CanonicalRGBA": "ab21855c7b210381e26290b763169279b186d46eb87a60f92163cc878efde5ba"
+          },
+          "headRows": {
+            "startY": 0,
+            "endYExclusive": 110,
+            "sha256CanonicalRGBA": "3163275962753b89400d2fa004bcaab9c9853d483444e7c867558c8ad0b51c63"
+          },
+          "allLockedPixels": 74513,
+          "sha256CanonicalLockedRGBA": "0eaa251686ea515dba757336059966d65fdca0dc6bd13ec650d05a5008a12880",
+          "stanceSource": "idle_4dir.png east column 1 crop (832,0,1664,1120), uniform BICUBIC/LANCZOS resize 240×324 (the exact fixture uses LANCZOS), paste at registered position, zero transparent RGB before hashes.",
+          "runtimeReferencePasteXY": [
+            37,
+            16
+          ]
+        },
+        "standingSourcePath": "public/paint/people/男性/1号/idle_4dir.png",
+        "standingSourceSha256": "932059f1570fa61d176b7bdd6498b95c2f1c0a4b3459cd5a1c7b870a644c48a6"
+      },
+      "pet-cat-1": {
+        "alphaBBox": [
+          90,
+          19,
+          241,
+          338
+        ],
+        "headBandWide": 116,
+        "standingSideBand": 116,
+        "crown": [
+          162,
+          19
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          240,
+          159
+        ],
+        "file": "public/paint/people/男性/1号/ink-pet-cat-1.webp",
+        "sha256": "bdf3e4e094d7e1439be8e2cce9d61b35e62bf9ea5806879f0837a0675e02ceb2",
+        "headHeight": 105,
+        "standingHeadHeight": 105,
+        "standingHeight": 319,
+        "headHeightRatio": 0.3292,
+        "stanceLocked": true,
+        "lockedRegions": {
+          "head": "Exact original visible face/head pixels through chin; bounded at right edge of source head so reaching arm remains visible. Complete rows 0..109 also pixel-identical.",
+          "lowerBody": {
+            "startY": 246,
+            "endYExclusive": 360,
+            "sha256CanonicalRGBA": "ab21855c7b210381e26290b763169279b186d46eb87a60f92163cc878efde5ba"
+          },
+          "headRows": {
+            "startY": 0,
+            "endYExclusive": 110,
+            "sha256CanonicalRGBA": "3163275962753b89400d2fa004bcaab9c9853d483444e7c867558c8ad0b51c63"
+          },
+          "allLockedPixels": 74513,
+          "sha256CanonicalLockedRGBA": "0eaa251686ea515dba757336059966d65fdca0dc6bd13ec650d05a5008a12880",
+          "stanceSource": "idle_4dir.png east column 1 crop (832,0,1664,1120), uniform BICUBIC/LANCZOS resize 240×324 (the exact fixture uses LANCZOS), paste at registered position, zero transparent RGB before hashes.",
+          "runtimeReferencePasteXY": [
+            37,
+            16
+          ]
+        },
+        "standingSourcePath": "public/paint/people/男性/1号/idle_4dir.png",
+        "standingSourceSha256": "932059f1570fa61d176b7bdd6498b95c2f1c0a4b3459cd5a1c7b870a644c48a6"
+      },
+      "pet-cat-2": {
+        "alphaBBox": [
+          90,
+          19,
+          239,
+          338
+        ],
+        "headBandWide": 116,
+        "standingSideBand": 116,
+        "crown": [
+          162,
+          19
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          238,
+          121
+        ],
+        "file": "public/paint/people/男性/1号/ink-pet-cat-2.webp",
+        "sha256": "88262391828273a0d70d46941e57dac069100925a071d99af3c8dc799a75c466",
+        "headHeight": 105,
+        "standingHeadHeight": 105,
+        "standingHeight": 319,
+        "headHeightRatio": 0.3292,
+        "stanceLocked": true,
+        "lockedRegions": {
+          "head": "Exact original visible face/head pixels through chin; bounded at right edge of source head so reaching arm remains visible. Complete rows 0..109 also pixel-identical.",
+          "lowerBody": {
+            "startY": 246,
+            "endYExclusive": 360,
+            "sha256CanonicalRGBA": "ab21855c7b210381e26290b763169279b186d46eb87a60f92163cc878efde5ba"
+          },
+          "headRows": {
+            "startY": 0,
+            "endYExclusive": 110,
+            "sha256CanonicalRGBA": "3163275962753b89400d2fa004bcaab9c9853d483444e7c867558c8ad0b51c63"
+          },
+          "allLockedPixels": 74513,
+          "sha256CanonicalLockedRGBA": "0eaa251686ea515dba757336059966d65fdca0dc6bd13ec650d05a5008a12880",
+          "stanceSource": "idle_4dir.png east column 1 crop (832,0,1664,1120), uniform BICUBIC/LANCZOS resize 240×324 (the exact fixture uses LANCZOS), paste at registered position, zero transparent RGB before hashes.",
+          "runtimeReferencePasteXY": [
+            37,
+            16
+          ]
+        },
+        "standingSourcePath": "public/paint/people/男性/1号/idle_4dir.png",
+        "standingSourceSha256": "932059f1570fa61d176b7bdd6498b95c2f1c0a4b3459cd5a1c7b870a644c48a6"
+      },
+      "tease-cat-0": {
+        "alphaBBox": [
+          97,
+          21,
+          300,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 119,
+        "crown": [
+          154,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          269,
+          149
+        ],
+        "file": "public/paint/people/男性/1号/ink-tease-cat-0.webp",
+        "sha256": "70a94e5e289e4d4d3b6ca195e2b385b54e2632fa2dd30241251c6f87a15e8d5e",
+        "isotropicScale": 0.676595744680851
+      },
+      "tease-cat-1": {
+        "alphaBBox": [
+          97,
+          21,
+          267,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 119,
+        "crown": [
+          153,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          251,
+          162
+        ],
+        "file": "public/paint/people/男性/1号/ink-tease-cat-1.webp",
+        "sha256": "7e11f57de1c07ec3ea5b47b0c56a41aa971cff7f7ab1dc43c7ed8b6acd5e37de",
+        "isotropicScale": 0.6780383795309168
+      },
+      "tease-cat-2": {
+        "alphaBBox": [
+          97,
+          21,
+          302,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 119,
+        "crown": [
+          153,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          272,
+          150
+        ],
+        "file": "public/paint/people/男性/1号/ink-tease-cat-2.webp",
+        "sha256": "81a1422f4498f1a5881c992b4ec51382b0c9ee8af49d7fc7e3564ae0a8c625fe",
+        "isotropicScale": 0.6780383795309168
+      }
+    },
+    "classic-peach": {
+      "pet-cat-0": {
+        "alphaBBox": [
+          76,
+          25,
+          241,
+          338
+        ],
+        "headBandWide": 121,
+        "standingSideBand": 121,
+        "crown": [
+          152,
+          25
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          240,
+          128
+        ],
+        "file": "public/paint/people/女性/1号/peach-pet-cat-0.webp",
+        "sha256": "4d0100f3d6d4d106a7410b94c3ab7cd05e260418eb13e1bc5ebcb4b933ff820e",
+        "headHeight": 107,
+        "standingHeadHeight": 107,
+        "standingHeight": 313,
+        "headHeightRatio": 0.3419,
+        "stanceLocked": true,
+        "lockedRegions": {
+          "head": "Exact original visible face/head pixels through chin; bounded at right edge of source head so reaching arm remains visible. Complete rows 0..109 also pixel-identical.",
+          "lowerBody": {
+            "startY": 225,
+            "endYExclusive": 360,
+            "sha256CanonicalRGBA": "982cc3c35c0baf0d2309645a84e35a05b8f0a1f51794b5a0d049bc1da3198b88"
+          },
+          "headRows": {
+            "startY": 0,
+            "endYExclusive": 110,
+            "sha256CanonicalRGBA": "bab5d46f57f0b37a6508bf5c6270157124fbe27e9055d35ef31c4022047ae0be"
+          },
+          "allLockedPixels": 93097,
+          "sha256CanonicalLockedRGBA": "07b95f22d34fd203f6a6065e52b59ff7b2c9bbd1b9a0d7ce2020599dbd733399",
+          "stanceSource": "idle_4dir.png east column 1 crop (832,0,1664,1120), uniform BICUBIC/LANCZOS resize 240×324 (the exact fixture uses LANCZOS), paste at registered position, zero transparent RGB before hashes.",
+          "runtimeReferencePasteXY": [
+            38,
+            20
+          ]
+        },
+        "standingSourcePath": "public/paint/people/女性/1号/idle_4dir.png",
+        "standingSourceSha256": "e96eb40921a2a95e1e90f1e68678c6bc7ef0f9c376466318fda5602d1c072cea"
+      },
+      "pet-cat-1": {
+        "alphaBBox": [
+          76,
+          25,
+          237,
+          338
+        ],
+        "headBandWide": 121,
+        "standingSideBand": 121,
+        "crown": [
+          152,
+          25
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          236,
+          159
+        ],
+        "file": "public/paint/people/女性/1号/peach-pet-cat-1.webp",
+        "sha256": "dc5e9631a820d9a32c8b3c5ea1a27b32c72263be4f331f4551e4df23db02c5e6",
+        "headHeight": 107,
+        "standingHeadHeight": 107,
+        "standingHeight": 313,
+        "headHeightRatio": 0.3419,
+        "stanceLocked": true,
+        "lockedRegions": {
+          "head": "Exact original visible face/head pixels through chin; bounded at right edge of source head so reaching arm remains visible. Complete rows 0..109 also pixel-identical.",
+          "lowerBody": {
+            "startY": 225,
+            "endYExclusive": 360,
+            "sha256CanonicalRGBA": "982cc3c35c0baf0d2309645a84e35a05b8f0a1f51794b5a0d049bc1da3198b88"
+          },
+          "headRows": {
+            "startY": 0,
+            "endYExclusive": 110,
+            "sha256CanonicalRGBA": "bab5d46f57f0b37a6508bf5c6270157124fbe27e9055d35ef31c4022047ae0be"
+          },
+          "allLockedPixels": 93097,
+          "sha256CanonicalLockedRGBA": "07b95f22d34fd203f6a6065e52b59ff7b2c9bbd1b9a0d7ce2020599dbd733399",
+          "stanceSource": "idle_4dir.png east column 1 crop (832,0,1664,1120), uniform BICUBIC/LANCZOS resize 240×324 (the exact fixture uses LANCZOS), paste at registered position, zero transparent RGB before hashes.",
+          "runtimeReferencePasteXY": [
+            38,
+            20
+          ]
+        },
+        "standingSourcePath": "public/paint/people/女性/1号/idle_4dir.png",
+        "standingSourceSha256": "e96eb40921a2a95e1e90f1e68678c6bc7ef0f9c376466318fda5602d1c072cea"
+      },
+      "pet-cat-2": {
+        "alphaBBox": [
+          76,
+          25,
+          231,
+          338
+        ],
+        "headBandWide": 121,
+        "standingSideBand": 121,
+        "crown": [
+          152,
+          25
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          230,
+          120
+        ],
+        "file": "public/paint/people/女性/1号/peach-pet-cat-2.webp",
+        "sha256": "4f3fb3be755ec088252188abf3b27bcfa7bb66f43753129bbc7f327affd21164",
+        "headHeight": 107,
+        "standingHeadHeight": 107,
+        "standingHeight": 313,
+        "headHeightRatio": 0.3419,
+        "stanceLocked": true,
+        "lockedRegions": {
+          "head": "Exact original visible face/head pixels through chin; bounded at right edge of source head so reaching arm remains visible. Complete rows 0..109 also pixel-identical.",
+          "lowerBody": {
+            "startY": 225,
+            "endYExclusive": 360,
+            "sha256CanonicalRGBA": "982cc3c35c0baf0d2309645a84e35a05b8f0a1f51794b5a0d049bc1da3198b88"
+          },
+          "headRows": {
+            "startY": 0,
+            "endYExclusive": 110,
+            "sha256CanonicalRGBA": "bab5d46f57f0b37a6508bf5c6270157124fbe27e9055d35ef31c4022047ae0be"
+          },
+          "allLockedPixels": 93097,
+          "sha256CanonicalLockedRGBA": "07b95f22d34fd203f6a6065e52b59ff7b2c9bbd1b9a0d7ce2020599dbd733399",
+          "stanceSource": "idle_4dir.png east column 1 crop (832,0,1664,1120), uniform BICUBIC/LANCZOS resize 240×324 (the exact fixture uses LANCZOS), paste at registered position, zero transparent RGB before hashes.",
+          "runtimeReferencePasteXY": [
+            38,
+            20
+          ]
+        },
+        "standingSourcePath": "public/paint/people/女性/1号/idle_4dir.png",
+        "standingSourceSha256": "e96eb40921a2a95e1e90f1e68678c6bc7ef0f9c376466318fda5602d1c072cea"
+      },
+      "tease-cat-0": {
+        "alphaBBox": [
+          82,
+          21,
+          262,
+          339
+        ],
+        "headBandWide": 120,
+        "standingSideBand": 121,
+        "crown": [
+          146,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          245,
+          143
+        ],
+        "file": "public/paint/people/女性/1号/peach-tease-cat-0.webp",
+        "sha256": "2b7f5f6da3b094fcefe92aa849c92440cc3a835b0a613407a5247370e3c38ad9",
+        "isotropicScale": 0.6570247933884298
+      },
+      "tease-cat-1": {
+        "alphaBBox": [
+          82,
+          21,
+          243,
+          339
+        ],
+        "headBandWide": 120,
+        "standingSideBand": 121,
+        "crown": [
+          146,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          234,
+          148
+        ],
+        "file": "public/paint/people/女性/1号/peach-tease-cat-1.webp",
+        "sha256": "9ea1e8b8ad183cb23861076def80ca19e04e9c49576c2294a91f1220b74e3b1b",
+        "isotropicScale": 0.6570247933884298
+      },
+      "tease-cat-2": {
+        "alphaBBox": [
+          82,
+          21,
+          269,
+          339
+        ],
+        "headBandWide": 120,
+        "standingSideBand": 121,
+        "crown": [
+          146,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          252,
+          136
+        ],
+        "file": "public/paint/people/女性/1号/peach-tease-cat-2.webp",
+        "sha256": "655c57a88727c73fe5e57ba53533e3a1d1c278ce4455e6c4385a031333763069",
+        "isotropicScale": 0.6570247933884298
+      }
+    },
+    "modern-ink": {
+      "pet-cat-0": {
+        "alphaBBox": [
+          83,
+          21,
+          244,
+          339
+        ],
+        "headBandWide": 123,
+        "standingSideBand": 117,
+        "crown": [
+          163,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          243,
+          140
+        ],
+        "file": "public/paint/people/男性/2号/ink-pet-cat-0.webp",
+        "sha256": "d0cbf9161a92d0c792a5efa98a695498cc4cc01ab57671843d92cdbf71f280fa",
+        "isotropicScale": 0.6476578411405295
+      },
+      "pet-cat-1": {
+        "alphaBBox": [
+          82,
+          21,
+          243,
+          339
+        ],
+        "headBandWide": 123,
+        "standingSideBand": 117,
+        "crown": [
+          163,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          242,
+          173
+        ],
+        "file": "public/paint/people/男性/2号/ink-pet-cat-1.webp",
+        "sha256": "6b792c2f4ccd5ce5d8e3a6747a3e3d55ff3d403108ce1526df16c2a9f0e14d26",
+        "isotropicScale": 0.6489795918367347
+      },
+      "pet-cat-2": {
+        "alphaBBox": [
+          83,
+          21,
+          244,
+          339
+        ],
+        "headBandWide": 122,
+        "standingSideBand": 117,
+        "crown": [
+          164,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          243,
+          140
+        ],
+        "file": "public/paint/people/男性/2号/ink-pet-cat-2.webp",
+        "sha256": "71ae5f0b33d88d6f24d5355fa98817c33be9ac5de50f07910b8c44c88fe8bb5c",
+        "isotropicScale": 0.6476578411405295
+      },
+      "tease-cat-0": {
+        "alphaBBox": [
+          83,
+          21,
+          295,
+          339
+        ],
+        "headBandWide": 123,
+        "standingSideBand": 117,
+        "crown": [
+          164,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          273,
+          134
+        ],
+        "file": "public/paint/people/男性/2号/ink-tease-cat-0.webp",
+        "sha256": "d17eee817fe81739d6ad92519b3264e157ffcf9938d2afcfdb6120becccadace",
+        "isotropicScale": 0.6476578411405295
+      },
+      "tease-cat-1": {
+        "alphaBBox": [
+          83,
+          21,
+          257,
+          339
+        ],
+        "headBandWide": 122,
+        "standingSideBand": 117,
+        "crown": [
+          163,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          243,
+          205
+        ],
+        "file": "public/paint/people/男性/2号/ink-tease-cat-1.webp",
+        "sha256": "c987034b28a31911276efd35cea45c8d7ce301e8dd9477cbac7d8cf1540964cd",
+        "isotropicScale": 0.6476578411405295
+      },
+      "tease-cat-2": {
+        "alphaBBox": [
+          83,
+          21,
+          303,
+          339
+        ],
+        "headBandWide": 122,
+        "standingSideBand": 117,
+        "crown": [
+          163,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          279,
+          147
+        ],
+        "file": "public/paint/people/男性/2号/ink-tease-cat-2.webp",
+        "sha256": "1547d1d248018ce7dbe6c94ab67db4a8c437c606033982bf36838c4d78de7cef",
+        "isotropicScale": 0.6476578411405295
+      }
+    },
+    "modern-peach": {
+      "pet-cat-0": {
+        "alphaBBox": [
+          88,
+          21,
+          246,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 114,
+        "crown": [
+          152,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          245,
+          114
+        ],
+        "file": "public/paint/people/女性/2号/peach-pet-cat-0.webp",
+        "sha256": "2b4e7dc2be86e95daabb5850d3363884e4f302b5b2d50ec1e222a5057b517279",
+        "isotropicScale": 0.5326633165829145
+      },
+      "pet-cat-1": {
+        "alphaBBox": [
+          88,
+          21,
+          246,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 114,
+        "crown": [
+          151,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          245,
+          151
+        ],
+        "file": "public/paint/people/女性/2号/peach-pet-cat-1.webp",
+        "sha256": "d96e956186f4192957fbaaec438d66d48e18c776a6afe85175415f63ad01674b",
+        "isotropicScale": 0.5326633165829145
+      },
+      "pet-cat-2": {
+        "alphaBBox": [
+          88,
+          21,
+          244,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 114,
+        "crown": [
+          151,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          243,
+          114
+        ],
+        "file": "public/paint/people/女性/2号/peach-pet-cat-2.webp",
+        "sha256": "811591e712bc6c347ca40f6ae61798e79f6aae3bb86d122d5b1a06d8c4f73d1f",
+        "isotropicScale": 0.5326633165829145
+      },
+      "tease-cat-0": {
+        "alphaBBox": [
+          88,
+          21,
+          254,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 114,
+        "crown": [
+          152,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          241,
+          114
+        ],
+        "file": "public/paint/people/女性/2号/peach-tease-cat-0.webp",
+        "sha256": "a1b405cf5a09bd51d71e6737dfe2d2cef74f85fbe5c76443f7f609a3c2e0a43b",
+        "isotropicScale": 0.5317725752508361
+      },
+      "tease-cat-1": {
+        "alphaBBox": [
+          88,
+          21,
+          246,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 114,
+        "crown": [
+          151,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          236,
+          181
+        ],
+        "file": "public/paint/people/女性/2号/peach-tease-cat-1.webp",
+        "sha256": "29f9a3593b7dcc9740d47a25f21abbd2a3c99e966d9088dfbe946c33802fd0c3",
+        "isotropicScale": 0.5317725752508361
+      },
+      "tease-cat-2": {
+        "alphaBBox": [
+          88,
+          21,
+          270,
+          339
+        ],
+        "headBandWide": 111,
+        "standingSideBand": 114,
+        "crown": [
+          151,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          251,
+          146
+        ],
+        "file": "public/paint/people/女性/2号/peach-tease-cat-2.webp",
+        "sha256": "b12fa89da489f8e260a3e66ab3d5f5f832f78713a676a13d418e420531fda6ff",
+        "isotropicScale": 0.5326633165829145
+      }
+    },
+    "vintage-ink": {
+      "pet-cat-0": {
+        "alphaBBox": [
+          74,
+          21,
+          251,
+          339
+        ],
+        "headBandWide": 115,
+        "standingSideBand": 116,
+        "crown": [
+          147,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          250,
+          129
+        ],
+        "file": "public/paint/people/男性/3号/ink-pet-cat-0.webp",
+        "sha256": "5491c3a2e8bd79465862c92688a53e0fa287281770d22861097b89a602556a43",
+        "isotropicScale": 0.6450304259634888
+      },
+      "pet-cat-1": {
+        "alphaBBox": [
+          74,
+          21,
+          252,
+          339
+        ],
+        "headBandWide": 115,
+        "standingSideBand": 116,
+        "crown": [
+          147,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          251,
+          163
+        ],
+        "file": "public/paint/people/男性/3号/ink-pet-cat-1.webp",
+        "sha256": "86ee77eb0f6c33ee7a5ee2fd7c72ee6d12de18cc6c70118c19eb652f2bfe021a",
+        "isotropicScale": 0.6463414634146342
+      },
+      "pet-cat-2": {
+        "alphaBBox": [
+          74,
+          21,
+          250,
+          339
+        ],
+        "headBandWide": 114,
+        "standingSideBand": 116,
+        "crown": [
+          146,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          249,
+          129
+        ],
+        "file": "public/paint/people/男性/3号/ink-pet-cat-2.webp",
+        "sha256": "3720bcb58a09692c8209c18d576304da2c98dd412cdea3f9e4ce427d33b0e536",
+        "isotropicScale": 0.6463414634146342
+      },
+      "tease-cat-0": {
+        "alphaBBox": [
+          74,
+          21,
+          303,
+          339
+        ],
+        "headBandWide": 115,
+        "standingSideBand": 116,
+        "crown": [
+          147,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          277,
+          141
+        ],
+        "file": "public/paint/people/男性/3号/ink-tease-cat-0.webp",
+        "sha256": "be990d21710be7eb77d72bcf732effc59e7bfa0439549456aa19611c61195c0d",
+        "isotropicScale": 0.6463414634146342
+      },
+      "tease-cat-1": {
+        "alphaBBox": [
+          74,
+          21,
+          252,
+          339
+        ],
+        "headBandWide": 115,
+        "standingSideBand": 116,
+        "crown": [
+          147,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          240,
+          196
+        ],
+        "file": "public/paint/people/男性/3号/ink-tease-cat-1.webp",
+        "sha256": "87eb17abe749b432f2554b230b5a882b5d814bc3c0fc6c54e19f904c61dbafb3",
+        "isotropicScale": 0.6463414634146342
+      },
+      "tease-cat-2": {
+        "alphaBBox": [
+          74,
+          21,
+          309,
+          339
+        ],
+        "headBandWide": 114,
+        "standingSideBand": 116,
+        "crown": [
+          146,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          281,
+          164
+        ],
+        "file": "public/paint/people/男性/3号/ink-tease-cat-2.webp",
+        "sha256": "626d39fdb6b47a06e4500b28e9c28db2283c517ca31f5d9a056e0c1333de124f",
+        "isotropicScale": 0.6463414634146342
+      }
+    },
+    "vintage-peach": {
+      "pet-cat-0": {
+        "alphaBBox": [
+          80,
+          21,
+          250,
+          339
+        ],
+        "headBandWide": 127,
+        "standingSideBand": 129,
+        "crown": [
+          142,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          249,
+          137
+        ],
+        "file": "public/paint/people/女性/3号/peach-pet-cat-0.webp",
+        "sha256": "81c35ea6bc196c844450efa4969930922261bdaf6736ea0f9727213bffd9e87f",
+        "isotropicScale": 0.6666666666666666
+      },
+      "pet-cat-1": {
+        "alphaBBox": [
+          81,
+          21,
+          250,
+          339
+        ],
+        "headBandWide": 126,
+        "standingSideBand": 129,
+        "crown": [
+          142,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          249,
+          165
+        ],
+        "file": "public/paint/people/女性/3号/peach-pet-cat-1.webp",
+        "sha256": "b550e0eb0c53607318d6ae44d7b9a498a3dd7316c95f57e4bd6142adbcebc81f",
+        "isotropicScale": 0.6666666666666666
+      },
+      "pet-cat-2": {
+        "alphaBBox": [
+          81,
+          21,
+          250,
+          339
+        ],
+        "headBandWide": 126,
+        "standingSideBand": 129,
+        "crown": [
+          142,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          249,
+          137
+        ],
+        "file": "public/paint/people/女性/3号/peach-pet-cat-2.webp",
+        "sha256": "41ed160e125a43ef64bd5fda5c281c8fb2d87d32d91b6f8c5345d2ccc4805b8c",
+        "isotropicScale": 0.6666666666666666
+      },
+      "tease-cat-0": {
+        "alphaBBox": [
+          80,
+          21,
+          292,
+          339
+        ],
+        "headBandWide": 127,
+        "standingSideBand": 129,
+        "crown": [
+          141,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          267,
+          132
+        ],
+        "file": "public/paint/people/女性/3号/peach-tease-cat-0.webp",
+        "sha256": "0ee06796c008997356cc39be3c3f258f26c09bc5de6dc65feab0461c9ca953e4",
+        "isotropicScale": 0.6680672268907563
+      },
+      "tease-cat-1": {
+        "alphaBBox": [
+          81,
+          21,
+          263,
+          339
+        ],
+        "headBandWide": 127,
+        "standingSideBand": 129,
+        "crown": [
+          142,
+          21
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          243,
+          198
+        ],
+        "file": "public/paint/people/女性/3号/peach-tease-cat-1.webp",
+        "sha256": "c3f9a9da1691536e142e6fce4332363f55e115f9d8312999bdb2a811606db2c1",
+        "isotropicScale": 0.6680672268907563
+      },
+      "tease-cat-2": {
+        "alphaBBox": [
+          81,
+          21,
+          309,
+          339
+        ],
+        "headBandWide": 126,
+        "standingSideBand": 129,
+        "crown": [
+          142,
+          22
+        ],
+        "footAnchor": [
+          160,
+          338
+        ],
+        "contact": [
+          281,
+          152
+        ],
+        "file": "public/paint/people/女性/3号/peach-tease-cat-2.webp",
+        "sha256": "1d5ac856b7066000a95fcdcfc512b120ac34fe98947db518fd6e04dde26db6cc",
+        "isotropicScale": 0.6680672268907563
+      }
+    }
+  }
+}

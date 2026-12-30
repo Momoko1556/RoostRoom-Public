@@ -1,0 +1,31 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,writeFile,rm} from 'node:fs/promises';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {once} from 'node:events';
+import {readCloudReleaseConfig} from '../cloud-release-config.mjs';
+import {serve} from '../server.mjs';
+test('shipping release origin needs no terminal configuration; development remains local-only',async t=>{
+ const folder=await mkdtemp(join(tmpdir(),'roost-release-')),file=join(folder,'release-cloud.json'),data=join(folder,'room');
+ let server;
+ const close=async()=>{if(server){server.closeAllConnections();await new Promise(r=>server.close(r));server=null;}};
+ t.after(async()=>{await close();await rm(folder,{recursive:true,force:true});});
+ const cfg=(env={})=>readCloudReleaseConfig({env,file});
+ assert.equal(cfg().origin,undefined);
+ await writeFile(file,JSON.stringify({version:1,origin:'http://relay.example.com',inviteMode:true}));
+ assert.ok(cfg().warning);assert.equal(cfg().origin,undefined);
+ await writeFile(file,JSON.stringify({version:1,origin:'https://relay.example.com',inviteMode:true}));
+ assert.deepEqual(cfg(),{origin:'https://relay.example.com',inviteMode:true});
+ assert.deepEqual(cfg({ROOST_RELAY_INVITE_MODE:'0'}),{origin:undefined,inviteMode:false});
+ assert.deepEqual(cfg({ROOST_RELAY_ORIGIN:'https://developer.example.com',ROOST_RELAY_INVITE_MODE:'1'}),{origin:'https://developer.example.com',inviteMode:true});
+ // Normal room startup shows the invitation screen, no cloud request sent until activation.
+ server=serve({port:0,data,relayReleaseConfigFile:file,onlineUrl:'disabled',mcp:null});
+ await once(server,'listening');
+ const local='http://127.0.0.1:'+server.address().port;
+ const cookie=(await fetch(local+'/room')).headers.get('set-cookie').split(';')[0];
+ const html=await (await fetch(local+'/cloud-connect',{headers:{cookie}})).text();
+ assert.match(html,/首次启用云端接入/);
+ assert.ok(!html.includes('https://relay.example.com/mcp'));
+ await close();
+});

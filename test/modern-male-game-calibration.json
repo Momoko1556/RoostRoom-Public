@@ -1,0 +1,48 @@
+{
+  "sha256": "16a33f35da3bd5f2db8e06d9d889795a034f38ec35369cea6d83b1f536c66e29",
+  "sourceSha256": "e32949fabfde8975d5873fe7a28fd6e14f0b3ffe57aea688d956e01508d78da2",
+  "bbox": [
+    111,
+    194,
+    179,
+    225
+  ],
+  "width": 256,
+  "height": 1080,
+  "frames": {
+    "button": {
+      "deltaPixels": 795,
+      "bbox": [
+        146,
+        194,
+        179,
+        225
+      ],
+      "alignmentShift": [
+        0,
+        0
+      ],
+      "alignmentMAE": 4.266280353200883,
+      "generatedRawSha256": "6f71261d3c5e2db474f7c8b63a79170547f67fee7dd67503f1e5fd4eb904ffdd"
+    },
+    "stick": {
+      "deltaPixels": 796,
+      "bbox": [
+        111,
+        195,
+        143,
+        225
+      ],
+      "alignmentShift": [
+        0,
+        0
+      ],
+      "alignmentMAE": 3.6169590643274856,
+      "generatedRawSha256": "fd9d223ae2ba79abab7c642fa555cb25a03433541eb8de12cc68851676a33f14"
+    }
+  },
+  "outsideSelectionIdentical": true,
+  "alphaIdentical": true,
+  "uniqueFrames": 3,
+  "authoredGamepadEdits": true
+}

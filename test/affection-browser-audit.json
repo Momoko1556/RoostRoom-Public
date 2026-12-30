@@ -1,0 +1,572 @@
+{
+  "testEnvironment": "Headless Chrome on Windows using isolated temporary room state, actual UI controls, local synthetic bridge binding; not the user room.",
+  "runs": {
+    "hug": {
+      "actions": [
+        "hug"
+      ],
+      "planned": 36,
+      "orders": 36,
+      "ownerInvites": 36,
+      "agentInvites": 36,
+      "declines": 1,
+      "stale": 2,
+      "backendDenials": 75,
+      "loadRetries": 1,
+      "oneShotFinishes": 0,
+      "errors": [],
+      "passed": true,
+      "command": "node test/browser-affection-matrix-windows.mjs --action hug",
+      "art": [
+        {
+          "action": "hug",
+          "key": "classic-peach__classic-peach",
+          "url": "/paint/pairs/hug/classic-peach__classic-peach.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-peach__classic-ink",
+          "url": "/paint/pairs/hug/classic-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-peach__modern-peach",
+          "url": "/paint/pairs/hug/classic-peach__modern-peach.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-peach__modern-ink",
+          "url": "/paint/pairs/hug/classic-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-peach__vintage-peach",
+          "url": "/paint/pairs/hug/classic-peach__vintage-peach.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-peach__vintage-ink",
+          "url": "/paint/pairs/hug/classic-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-ink__classic-ink",
+          "url": "/paint/pairs/hug/classic-ink__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-peach__classic-ink",
+          "url": "/paint/pairs/hug/modern-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-ink__modern-ink",
+          "url": "/paint/pairs/hug/classic-ink__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "vintage-peach__classic-ink",
+          "url": "/paint/pairs/hug/vintage-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "classic-ink__vintage-ink",
+          "url": "/paint/pairs/hug/classic-ink__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-peach__modern-peach",
+          "url": "/paint/pairs/hug/modern-peach__modern-peach.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-peach__modern-ink",
+          "url": "/paint/pairs/hug/modern-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-peach__vintage-peach",
+          "url": "/paint/pairs/hug/modern-peach__vintage-peach.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-peach__vintage-ink",
+          "url": "/paint/pairs/hug/modern-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-ink__modern-ink",
+          "url": "/paint/pairs/hug/modern-ink__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "vintage-peach__modern-ink",
+          "url": "/paint/pairs/hug/vintage-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "modern-ink__vintage-ink",
+          "url": "/paint/pairs/hug/modern-ink__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "vintage-peach__vintage-peach",
+          "url": "/paint/pairs/hug/vintage-peach__vintage-peach.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "vintage-peach__vintage-ink",
+          "url": "/paint/pairs/hug/vintage-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "hug",
+          "key": "vintage-ink__vintage-ink",
+          "url": "/paint/pairs/hug/vintage-ink__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "actualScreenshotCount": 21
+    },
+    "kiss": {
+      "actions": [
+        "kiss"
+      ],
+      "planned": 18,
+      "orders": 18,
+      "ownerInvites": 18,
+      "agentInvites": 18,
+      "declines": 1,
+      "stale": 2,
+      "backendDenials": 75,
+      "loadRetries": 1,
+      "oneShotFinishes": 9,
+      "errors": [],
+      "passed": true,
+      "command": "node test/browser-affection-matrix-windows.mjs --action kiss",
+      "art": [
+        {
+          "action": "kiss",
+          "key": "classic-peach__classic-ink",
+          "url": "/paint/pairs/kiss/classic-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "classic-peach__modern-ink",
+          "url": "/paint/pairs/kiss/classic-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "classic-peach__vintage-ink",
+          "url": "/paint/pairs/kiss/classic-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "modern-peach__classic-ink",
+          "url": "/paint/pairs/kiss/modern-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "vintage-peach__classic-ink",
+          "url": "/paint/pairs/kiss/vintage-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "modern-peach__modern-ink",
+          "url": "/paint/pairs/kiss/modern-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "modern-peach__vintage-ink",
+          "url": "/paint/pairs/kiss/modern-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "vintage-peach__modern-ink",
+          "url": "/paint/pairs/kiss/vintage-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "kiss",
+          "key": "vintage-peach__vintage-ink",
+          "url": "/paint/pairs/kiss/vintage-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        }
+      ],
+      "actualScreenshotCount": 9
+    },
+    "lift": {
+      "actions": [
+        "lift"
+      ],
+      "planned": 18,
+      "orders": 18,
+      "ownerInvites": 18,
+      "agentInvites": 18,
+      "declines": 1,
+      "stale": 2,
+      "backendDenials": 3,
+      "loadRetries": 1,
+      "oneShotFinishes": 9,
+      "errors": [],
+      "passed": true,
+      "command": "node test/browser-affection-matrix-windows.mjs --action lift",
+      "art": [
+        {
+          "action": "lift",
+          "key": "classic-peach__classic-ink",
+          "url": "/paint/pairs/lift/classic-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "classic-peach__modern-ink",
+          "url": "/paint/pairs/lift/classic-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "classic-peach__vintage-ink",
+          "url": "/paint/pairs/lift/classic-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "modern-peach__classic-ink",
+          "url": "/paint/pairs/lift/modern-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "vintage-peach__classic-ink",
+          "url": "/paint/pairs/lift/vintage-peach__classic-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "modern-peach__modern-ink",
+          "url": "/paint/pairs/lift/modern-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "modern-peach__vintage-ink",
+          "url": "/paint/pairs/lift/modern-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "vintage-peach__modern-ink",
+          "url": "/paint/pairs/lift/vintage-peach__modern-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        },
+        {
+          "action": "lift",
+          "key": "vintage-peach__vintage-ink",
+          "url": "/paint/pairs/lift/vintage-peach__vintage-ink.webp",
+          "animated": true,
+          "observedFrames": [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        }
+      ],
+      "actualScreenshotCount": 9
+    }
+  },
+  "focusedLiftRetry": {
+    "command": "node test/browser-affection-matrix-windows.mjs --action lift --retry-only",
+    "passed": true,
+    "loadRetries": 1,
+    "errorCleared": true,
+    "errors": []
+  },
+  "summary": {
+    "orderedActionCastConfigurations": 72,
+    "ownerInitiatedAccepted": 72,
+    "agentInitiatedAccepted": 72,
+    "renderedDistinctAtlases": 39,
+    "authoredUniqueFramesObserved": 156,
+    "oneShotAutomaticGroundReturns": 18,
+    "declinedInvitations": 3,
+    "staleInvitationGuards": 6,
+    "backendDeniedRequests": 153,
+    "blockedLoadAndExplicitRetryChecks": 4,
+    "javascriptErrors": 0,
+    "passed": true
+  }
+}

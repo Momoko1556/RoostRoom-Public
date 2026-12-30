@@ -1,0 +1,198 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash,randomBytes} from 'node:crypto';
+import {once} from 'node:events';
+import {request} from 'node:http';
+import {setTimeout as delay} from 'node:timers/promises';
+import {mkdtemp,writeFile,readFile,rm,readdir} from 'node:fs/promises';
+import {spawn} from 'node:child_process';
+import {createServer as createTCP} from 'node:net';
+import {fileURLToPath} from 'node:url';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {serve} from '../server.mjs';
+import {create} from '../room.mjs';
+import {createRemoteGateway} from '../remote-mcp-gateway.mjs';
+
+const hex=s=>createHash('sha256').update(s).digest('hex');
+const random=()=>randomBytes(32).toString('base64url');
+const pkce=s=>createHash('sha256').update(s).digest('base64url');
+const publicOrigin='https://roost.example.test';
+const resource=publicOrigin+'/mcp';
+const callback='https://oauth-redirect.googleusercontent.com/r/test-roost';
+const clientId='gemini-test';
+const secret=random(),owner=random(),verifier=random();
+const binding={adapter:'Gemini',thread:'synthetic-connection',agent:'guyuan'};
+const allowed=['status','inbox','wait_event','say','reply','act','invite_user'];
+
+test('actual isolated room, OAuth discovery, owner consent, PKCE, tool call and revocation', {timeout:20000}, async t=>{
+ const data=await mkdtemp(join(tmpdir(),'roost-remote-test-'));
+ await writeFile(join(data,'room.json'),JSON.stringify(create()));
+ const upstreamToken=random();
+ const room=serve({port:0,data,mcp:{binding,token:upstreamToken,hosts:['no-callback.invalid'],revokeAfterUnbind:true}});
+ await once(room,'listening');
+ const upstream='http://127.0.0.1:'+room.address().port;
+ const config={publicOrigin,upstream:upstream+'/mcp',upstreamToken,ownerProofHash:hex(owner),bindingLabel:'Gemini synthetic room',tools:allowed,clients:[{id:clientId,name:'测试 Gemini',authMethod:'client_secret_post',secretHash:hex(secret),redirectUris:[callback]}],dynamicRedirectUris:[callback]};
+ const gate=createRemoteGateway(config);
+ gate.listen(0,'127.0.0.1');await once(gate,'listening');
+ const base='http://127.0.0.1:'+gate.address().port;
+ t.after(async()=>{gate.closeAllConnections();room.closeAllConnections();await Promise.all([new Promise(r=>gate.close(r)),new Promise(r=>room.close(r))]);await rm(data,{recursive:true,force:true});});
+ const key=(await readFile(join(data,'bridge.key'),'utf8')).trim();
+ async function event(value){const r=await fetch(upstream+'/api/event',{method:'POST',headers:{authorization:'Bearer '+key,'content-type':'application/json'},body:JSON.stringify(value)}); assert.equal(r.status,200);return r.json();}
+ await event({kind:'bind',...binding});
+ const req=(p,o={})=>fetch(base+p,{redirect:'manual',...o});
+ const query=new URLSearchParams({client_id:clientId,redirect_uri:callback,response_type:'code',scope:'roostroom',state:'test-state',resource,code_challenge:pkce(verifier),code_challenge_method:'S256'});
+ const form=(p,values,headers={})=>req(p,{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded',...headers},body:new URLSearchParams(values)});
+ const rpc=(method,params,access,id=42,headers={})=>req('/mcp',{method:'POST',headers:{'content-type':'application/json',...(access?{authorization:'Bearer '+access}:{}),...headers},body:JSON.stringify({jsonrpc:'2.0',method,params,...(id===false?{}:{id})})});
+ const discovery=await (await req('/.well-known/oauth-protected-resource/mcp')).json();
+ assert.deepEqual(discovery.authorization_servers,[publicOrigin]);assert.equal(discovery.resource,resource);
+ const meta=await (await req('/.well-known/oauth-authorization-server')).json();
+ assert.deepEqual(meta.code_challenge_methods_supported,['S256']);
+ assert.equal(meta.registration_endpoint,publicOrigin+'/oauth/register');
+ const unauth=await rpc('tools/list',{});assert.equal(unauth.status,401);assert.match(unauth.headers.get('www-authenticate'),/oauth-protected-resource/);
+ assert.equal((await rpc('tools/list',{},upstreamToken)).status,401);
+ assert.equal((await req('/room')).status,404);assert.equal((await req('/api/state')).status,404);
+ assert.equal((await req('/oauth/authorize?'+new URLSearchParams({...Object.fromEntries(query),redirect_uri:'https://evil.test/callback'}))).status,400);
+ assert.equal((await req('/oauth/authorize?'+new URLSearchParams({...Object.fromEntries(query),code_challenge_method:'plain'}))).status,400);
+ assert.equal((await req('/oauth/authorize?'+new URLSearchParams({...Object.fromEntries(query),resource:'https://evil.test/mcp'}))).status,400);
+ const login=await req('/oauth/authorize?'+query);
+ assert.equal(login.status,200);
+ assert.match(login.headers.get('content-security-policy'),/frame-ancestors 'none'/);
+ assert.equal(login.headers.get('referrer-policy'),'same-origin');
+ const page=await login.text();assert.match(page,/测试 Gemini/);assert.ok(!page.includes(owner)&&!page.includes(secret)&&!page.includes(upstreamToken));
+ const requestId=page.match(/name="request_id" value="([^"]+)"/)[1];
+ const proof={request_id:requestId,owner_proof:owner,decision:'allow'};
+ assert.equal((await form('/oauth/authorize',proof,{origin:'https://evil.test'})).status,403);
+ assert.equal((await form('/oauth/authorize',{...proof,owner_proof:'wrong'},{origin:publicOrigin})).status,403);
+ const consent=await form('/oauth/authorize',proof,{origin:publicOrigin});
+ assert.equal(consent.status,303);
+ const redirect=new URL(consent.headers.get('location'));assert.equal(redirect.origin,new URL(callback).origin);assert.equal(redirect.searchParams.get('state'),'test-state');
+ const code=redirect.searchParams.get('code');assert.ok(code);
+ assert.equal((await form('/oauth/authorize',proof,{origin:publicOrigin})).status,400);
+ const exchange={grant_type:'authorization_code',client_id:clientId,client_secret:secret,code,redirect_uri:callback,code_verifier:verifier,resource};
+ assert.equal((await form('/oauth/token',{...exchange,client_secret:'wrong'})).status,401);
+ assert.equal((await form('/oauth/token',{...exchange,code_verifier:random()})).status,400);
+ const tokenResponse=await form('/oauth/token',exchange);
+ assert.equal(tokenResponse.status,200);
+ const token=await tokenResponse.json();
+ assert.equal(token.token_type,'Bearer');assert.ok(token.access_token);assert.ok(token.refresh_token);
+ assert.notEqual(token.access_token,upstreamToken);
+ assert.equal((await form('/oauth/token',exchange)).status,400);
+ const init=await (await rpc('initialize',{protocolVersion:'2025-11-25',clientInfo:{name:'Gemini mock client',version:'1.0'},capabilities:{}},token.access_token)).json();
+ assert.equal(init.result.protocolVersion,'2025-11-25');assert.deepEqual(init.result.capabilities,{tools:{}});
+ assert.equal((await rpc('notifications/initialized',{},token.access_token,false)).status,202);
+ assert.equal((await req('/mcp',{headers:{authorization:'Bearer '+token.access_token}})).status,405);
+ const list=await (await rpc('tools/list',{},token.access_token)).json();
+ assert.deepEqual(list.result.tools.map(t=>t.name).sort(),[...allowed].sort());
+ assert.ok((await (await rpc('events/list',{},token.access_token)).json()).error);
+ assert.ok((await (await rpc('tools/call',{name:'work_start',arguments:{label:'no'}},token.access_token)).json()).error);
+ assert.equal((await rpc('tools/list',{},token.access_token,42,{origin:'https://evil.test'})).status,403);
+ async function call(name,args={},access=token.access_token){
+  const r=await rpc('tools/call',{name,arguments:args},access);
+  assert.equal(r.status,200);const body=await r.json();
+  assert.ok(body.result&&!body.result.isError,JSON.stringify(body));return JSON.parse(body.result.content[0].text);
+ }
+ const status=await call('status');assert.equal(status.pending,0);
+ await event({id:'hello',kind:'chat',text:'顾源测试消息'});
+ const inbox=await call('inbox');assert.equal(inbox.events[0].id,'hello');
+ await call('reply',{replyTo:'hello',text:'隔离房间真实工具调用'});
+ assert.equal((await call('status')).pending,0);
+ const wait=call('wait_event',{after:'hello',timeoutMs:3000});await delay(120);
+ await event({id:'wake',kind:'chat',text:'监听测试'});assert.equal((await wait).cursor,'wake');
+ await call('reply',{replyTo:'wake',text:'收到'});
+ await event({id:'tea',kind:'invite',spot:'tea',action:'drink',text:'一起喝茶'});
+ await call('act',{spot:'tea',action:'drink',inviteId:'tea'});
+ await call('reply',{replyTo:'tea',text:'好呀'});
+ assert.equal((await call('status')).pending,0);
+ // No route forwarding for the room UI, bridge API or arbitrary paths, even with valid OAuth.
+ assert.equal((await req('/api/event',{method:'POST',headers:{authorization:'Bearer '+token.access_token,'content-type':'application/json'},body:'{"kind":"unbind"}'})).status,404);
+ assert.equal((await req('/room',{headers:{authorization:'Bearer '+token.access_token}})).status,404);
+ assert.equal((await req('/mcp',{method:'POST',headers:{authorization:'Bearer '+token.access_token,'content-type':'application/json'},body:'x'})).status,400);
+ const hostSpoof=await new Promise((resolve,reject)=>{const r=request(base+'/mcp',{method:'POST',headers:{host:'evil.test','content-type':'application/json',authorization:'Bearer '+token.access_token}},x=>{x.resume();resolve(x.statusCode);});r.on('error',reject);r.end(JSON.stringify({jsonrpc:'2.0',id:42,method:'tools/list'}));});assert.equal(hostSpoof,400);
+ const dcr=await req('/oauth/register',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({client_name:'Fake client',redirect_uris:['https://evil.test'],token_endpoint_auth_method:'none'})});
+ assert.equal(dcr.status,400);
+ const goodDcr=await req('/oauth/register',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({client_name:'Client A',redirect_uris:[callback],token_endpoint_auth_method:'none',grant_types:['authorization_code','refresh_token'],response_types:['code']})});
+ assert.equal(goodDcr.status,201);assert.ok((await goodDcr.json()).client_id);
+ const ref=await form('/oauth/token',{grant_type:'refresh_token',refresh_token:token.refresh_token,client_id:clientId,client_secret:secret,resource});
+ assert.equal(ref.status,200);const newToken=await ref.json();assert.equal(newToken.refresh_token,token.refresh_token);
+ assert.equal((await rpc('tools/list',{},token.access_token)).status,401);
+ await call('status',{},newToken.access_token);
+ assert.equal((await form('/oauth/revoke',{token:newToken.refresh_token,client_id:clientId,client_secret:secret})).status,200);
+ assert.equal((await rpc('tools/list',{},newToken.access_token)).status,401);
+ assert.equal((await form('/oauth/token',{grant_type:'refresh_token',refresh_token:newToken.refresh_token,client_id:clientId,client_secret:secret})).status,400);
+ // Acquire a new grant; even unbind followed immediately by identical rebind cannot revive old access.
+ const auth2=await req('/oauth/authorize?'+query);
+ const uid2=(await auth2.text()).match(/name="request_id" value="([^"]+)"/)[1];
+ const approval2=await form('/oauth/authorize',{...proof,request_id:uid2},{origin:publicOrigin});
+ const code2=new URL(approval2.headers.get('location')).searchParams.get('code');
+ const token2=await (await form('/oauth/token',{...exchange,code:code2})).json();
+ await call('status',{},token2.access_token);
+ await event({kind:'unbind'});
+ await event({kind:'bind',...binding});
+ const denied=await (await rpc('tools/list',{},token2.access_token)).json();
+ assert.equal(denied.error.code,-32002);
+ assert.equal((await rpc('tools/list',{},token2.access_token)).status,401);
+ assert.equal((await req('/oauth/authorize?'+query)).status,503);
+});
+
+test('reject insecure config and arbitrary upstream destinations',()=>{
+ const c={publicOrigin,upstream:'http://127.0.0.1:4196/mcp',upstreamToken:random(),ownerProofHash:hex(owner),bindingLabel:'test',tools:['status'],clients:[{id:clientId,name:'test',authMethod:'none',redirectUris:[callback]}]};
+ assert.throws(()=>createRemoteGateway({...c,publicOrigin:'http://roost.example.test'}));
+ for(const upstream of ['http://192.168.1.4:4196/mcp','http://127.0.0.1:4196/api/state','http://127.0.0.1:4196/mcp?token=secret','https://127.0.0.1:4196/mcp'])assert.throws(()=>createRemoteGateway({...c,upstream}));
+ assert.throws(()=>createRemoteGateway({...c,tools:['execute']}));assert.throws(()=>createRemoteGateway({...c,clients:[]}));
+});
+
+
+test('opt-in launch scripts generate private config and start only loopback services', {timeout:15000}, async t=>{
+ const data=await mkdtemp(join(tmpdir(),'roost-remote-cli-'));
+ const root=fileURLToPath(new URL('../',import.meta.url));
+ const freePort=async()=>{const s=createTCP();s.listen(0,'127.0.0.1');await once(s,'listening');const p=s.address().port;await new Promise(r=>s.close(r));return p;};
+ const roomPort=await freePort();let gatePort=await freePort();while(gatePort===roomPort)gatePort=await freePort();
+ const env={...process.env,ROOST_DATA:data,ROOST_PORT:String(roomPort),ROOST_REMOTE_PORT:String(gatePort)};
+ let proc;
+ t.after(async()=>{if(proc&&proc.exitCode===null){proc.kill();await once(proc,'exit').catch(()=>{});}await rm(data,{recursive:true,force:true});});
+ const state=create();state.binding={...binding};
+ await writeFile(join(data,'room.json'),JSON.stringify(state));
+ const prep=spawn(process.execPath,['scripts/prepare-remote-mcp.mjs',publicOrigin,binding.adapter,binding.thread,binding.agent,callback],{cwd:root,env,stdio:['ignore','pipe','pipe']});
+ let out='',err='';prep.stdout.on('data',x=>out+=x);prep.stderr.on('data',x=>err+=x);
+ const [code]=await once(prep,'exit');assert.equal(code,0,err);
+ const folder=(await readdir(data)).find(x=>x.startsWith('remote-mcp-'));assert.ok(folder);
+ const dir=join(data,folder),file=join(dir,'gateway.json');
+ const config=JSON.parse(await readFile(file,'utf8'));
+ const ownerProof=(await readFile(join(dir,'owner-proof.txt'),'utf8')).trim();
+ const upstreamToken=(await readFile(join(dir,'upstream.token'),'utf8')).trim();
+ const creds=JSON.parse(await readFile(join(dir,'client-credentials.json'),'utf8'));
+ assert.ok(!out.includes(ownerProof)&&!out.includes(upstreamToken)&&!out.includes(creds.client_secret));
+ assert.ok(!JSON.stringify(config).includes(ownerProof)&&!JSON.stringify(config).includes(upstreamToken)&&!JSON.stringify(config).includes(creds.client_secret));
+ assert.equal(config.ownerProofHash,hex(ownerProof));assert.equal(config.clients[0].secretHash,hex(creds.client_secret));
+ proc=spawn(process.execPath,['scripts/start-remote-room.mjs',file],{cwd:root,env,stdio:['ignore','pipe','pipe']});
+ let log='',error='';proc.stdout.on('data',x=>log+=x);proc.stderr.on('data',x=>error+=x);
+ let response;
+ for(let i=0;i<30;i++){
+  try{response=await fetch('http://127.0.0.1:'+gatePort+'/.well-known/oauth-protected-resource/mcp');break;}catch{if(proc.exitCode!==null)break;await delay(100);}
+ }
+ assert.equal(response?.status,200,error);
+ assert.equal((await response.json()).resource,resource);
+ assert.equal((await fetch('http://127.0.0.1:'+roomPort+'/')).status,200);
+ assert.equal((await fetch('http://127.0.0.1:'+gatePort+'/room')).status,404);
+ assert.ok(!log.includes(ownerProof)&&!log.includes(upstreamToken)&&!log.includes(creds.client_secret));
+ proc.kill();await once(proc,'exit');proc=null;
+ const after=JSON.parse(await readFile(join(data,'room.json'),'utf8'));
+ after.binding={...binding,thread:'different'};await writeFile(join(data,'room.json'),JSON.stringify(after));
+ const bad=spawn(process.execPath,['scripts/start-remote-room.mjs',file],{cwd:root,env,stdio:['ignore','pipe','pipe']});
+ bad.stdout.resume();bad.stderr.resume();
+ assert.notEqual((await once(bad,'exit'))[0],0);
+ await assert.rejects(fetch('http://127.0.0.1:'+gatePort+'/.well-known/oauth-protected-resource/mcp'));
+});
+
+test('discovery-only exposes metadata but no room connection, registration, authorization or token',async t=>{
+ const g=createRemoteGateway({publicOrigin,upstream:'http://127.0.0.1:4196/mcp',upstreamToken:random(),ownerProofHash:hex(owner),bindingLabel:'discovery',tools:['status'],clients:[],dynamicRedirectUris:[],discoveryOnly:true});
+ g.listen(0,'127.0.0.1');await once(g,'listening');t.after(async()=>{g.closeAllConnections();await new Promise(r=>g.close(r));});
+ const base='http://127.0.0.1:'+g.address().port;
+ const meta=await (await fetch(base+'/.well-known/oauth-authorization-server')).json();
+ assert.equal(meta.registration_endpoint,publicOrigin+'/oauth/register');
+ const reg=await fetch(base+'/oauth/register',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({redirect_uris:[callback]})});
+ assert.equal(reg.status,400);assert.equal((await reg.json()).error,'discovery_only_configure_exact_redirect');
+ assert.equal((await fetch(base+'/oauth/token',{method:'POST'})).status,403);
+ assert.equal((await fetch(base+'/mcp',{method:'POST',headers:{authorization:'Bearer '+random(),'content-type':'application/json'},body:'{}'})).status,401);
+});
