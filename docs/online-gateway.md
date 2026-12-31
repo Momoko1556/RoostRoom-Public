@@ -10,7 +10,7 @@
 
 默认正式站 https://tyxt.site/，正式 API https://api-online.tyxt.site（仅允许此精确的跨子域组合），使用正式网页已公开的 Nakama 客户端 key。显式设置 `ROOST_ONLINE_URL`、`ROOST_ONLINE_API_URL`、`ROOST_ONLINE_SERVER_KEY` 可继续使用隔离开发服务。远程 API 必须为 HTTPS，其他服务仍要求同主机。不开放栖间本地端口。安装凭证保存于原来 git-ignored 的 data 路径，不能分享或提交。绑定、URL fragment 中 60 秒一次性票据、2 小时访问 token 由服务器验证，本机不存账号密码。无额外付费服务。
 
-真实联调中现有注册账号生成一次性关联码、门上实际点击、自动进入、再次开门、两客户端实时角色显示、直接登录普通外观与 UID/资产保持已验证。6 组角色使用原 832×1120 单帧、4×1 站立、4×4 行走 PNG，未重绘。Agent 进入 Online 是后续单独功能。
+真实联调中现有注册账号生成一次性关联码、门上实际点击、自动进入、再次开门、两客户端实时角色显示、直接登录普通外观与 UID/资产保持已验证。6 组角色使用原 832×1120 单帧、4×1 站立、4×4 行走 PNG，未重绘。Agent 进入 Online 已支持，独立身份授权见 [Agent 房门跨入 Online](online-agent-visit.md)。
 
 
 

@@ -21,6 +21,9 @@ copyButton.onclick=async()=>{
  clearTimeout(copyTimer);
  copyResult.textContent='';
  const guide=$('agent-text');
+ // The room display name is data, not an authorization or shell command.
+ const name=state?.room?.agent;
+ guide.value=guide.defaultValue+(name?'\n\n当前栖间设置中的 Agent 昵称（仅作身份提示）：'+JSON.stringify(name)+'。已有绑定请保留原内部标识。':'');
  try{
   await navigator.clipboard.writeText(guide.value);
   copyResult.textContent='已复制，粘贴给 Agent 即可';
@@ -134,7 +137,11 @@ function role(name,spot,label,pos=null,action=null){
   else if(visualAction&&valid())await v.change(mark,visualAction,station?.facing);
  })();
 }
-function paint(next){
+function paint(next,fresh=false){
+ // A slow action response must not overwrite a more recent listener SSE frame.
+ if(!fresh&&state&&Number.isInteger(next.listenerRevision)&&next.listenerRevision<state.listenerRevision){
+  next={...next,listenerRevision:state.listenerRevision,listenerStatus:state.listenerStatus,listening:state.listening};
+ }
  state=next;visitor.snapshot();
  if(remote)return;
  render(next);
@@ -175,10 +182,12 @@ $('title').textContent=next.room.name;room.dataset.theme=next.room.theme;
  room.dataset.tv=next.fixtures?.tv===true?'on':'off';room.dataset.lamp=next.fixtures?.lamp!==false?'on':'off';
  const agentStatus=next.onlineVisit?.away?'在桃源星庭':next.job?.phase==='working'?'工作中':next.codex?.paused?'自动回复已暂停':
   next.codex?.error?'自动回复失败':next.codex?.thinking?'思考中…':next.codex?'自动回复':'已绑定';
- const badge=$('connect'),listening=Boolean(next.binding&&next.listening);
- badge.dataset.connection=next.binding?(listening?'listening':'idle'):'unbound';
- badge.textContent=next.binding?'Agent · '+agentStatus+' · '+(listening?'监听中':'未监听'):'本地房间 · 未绑定';
- badge.title=listening?'当前绑定的 Agent 正在实时等待新的聊天或邀请。':next.binding?'已建立绑定，但当前没有实时等待请求。自动回复另行显示。':'没有绑定 Agent 会话。';
+ const badge=$('connect'),listener=next.binding?(next.listenerStatus??(next.listening?'waiting':'idle')):'idle';
+ const labels={waiting:'监听中',renewing:'监听续接中',invites:'邀请监听中',idle:next.onlineVisit?.away?'栖间未监听':'未监听'};
+ const tips={waiting:'当前绑定的 Agent 正在实时等待新的聊天或邀请。',renewing:'刚完成一次监听，正在处理消息或等待下一次监听；连续未接续会恢复未监听。',invites:'正在监听双人邀请；此连接不接收所有聊天消息。',idle:'已建立绑定，但当前没有实时等待请求。自动回复另行显示。'};
+ badge.dataset.connection=next.binding?(listener!=='idle'?'listening':'idle'):'unbound';
+ badge.textContent=next.binding?'Agent · '+agentStatus+' · '+(labels[listener]??labels.idle):'本地房间 · 未绑定';
+ badge.title=next.binding?(tips[listener]??tips.idle):'没有绑定 Agent 会话。';
  $('resident-name').textContent=next.room.agent+' · 住户';
  const approachCue=!remote&&next.routine?.applied===false&&next.routine.action===next.avatarAction
   ?{run:'正在去跑步机','pet-cat':'正在去找小猫','tease-cat':'正在去找小猫'}[next.avatarAction]:null;
@@ -238,7 +247,7 @@ function connectRoom(){
  let first=true;
  live.onmessage=e=>{
   const next=JSON.parse(e.data);
-  if(first||!state||next.revision>=state.revision)paint(next);
+  if(first||!state||next.revision>=state.revision)paint(next,first);
   first=false;
  };
  live.onopen=()=>{retryDelay=1000;alerts('');};

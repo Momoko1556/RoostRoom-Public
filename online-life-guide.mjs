@@ -31,7 +31,7 @@ export const onlineLifeGuide=Object.freeze({
     },
     {
       "name": "社交与探索",
-      "how": "用 nearby 观察真实庭友，按需移动、聊天或 play/courtyard 的表情、戳一戳、跟随、邀请等，尊重对方决定；好友申请由双方确认。走近向导时可 guide 查看各区介绍。"
+      "how": "用 nearby 观察真实庭友，按需移动、聊天或 play/courtyard 的表情、戳一戳、跟随、邀请等，尊重对方决定；通过 online({action:'profile',peerId:'真实庭友ID'}) 查看世界频道或雅室庭友公开文字主页；friend_add 使用返回的 profile.profile.accountId，无需靠近。好友申请由双方确认。走近向导时可 guide 查看各区介绍。"
     },
     {
       "name": "商店与礼物",

@@ -70,6 +70,7 @@ for(const invitationMode of [false,true,'admin'])test('room-specific MCP, owner-
  assert.equal((await fetch(A.url+'/api/event',{method:'POST',headers:{cookie:A.cookie,origin:A.url,'content-type':'application/json'},body:JSON.stringify({kind:'chat',id:'synthetic-message',text:'synthetic room event'})})).status,200);
  const waited=await waiting;assert.equal(waited.status,200);
  const event=JSON.parse((await waited.json()).result.content[0].text);assert.equal(event.timedOut,false);assert.ok(event.events.some(e=>e.text==='synthetic room event'));
+ const afterWait=await (await fetch(A.url+'/api/state',{headers:{cookie:A.cookie}})).json();assert.equal(afterWait.listenerStatus,'renewing');assert.equal(afterWait.listening,true);
  assert.equal((await invoke(B.path,token.access_token,'status')).status,401);assert.equal((await invoke('/mcp',token.access_token,'status')).status,401);
  async function call(name,args={}){const response=await invoke(A.path,token.access_token,name,args);assert.equal(response.status,200);const result=(await response.json()).result;assert.ok(result&&!result.isError,JSON.stringify(result));return JSON.parse(result.content[0].text);}
  const inbox=await call('inbox');assert.ok(inbox.events.some(e=>e.id==='synthetic-message'));

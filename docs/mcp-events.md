@@ -7,7 +7,7 @@
 1. 使用 Node.js 22 或更高版本，按 [接入指南](agent-mcp.md) 确认房间已绑定。保留原绑定，停下普通房间服务，避免两个进程写同一份数据。若使用自定义目录或端口，两个终端都设置相同的 ROOST_DATA 绝对路径和 ROOST_PORT。
 2. 在项目根目录执行下方命令。前三项换成绑定的平台、连接标识、角色标识。最后一项换成宿主提供的可信 HTTPS 回调主机名，可用空格追加多个。示例域名不能接收实际事件。
 
-    node scripts/start-events.mjs Dot room-session-a moyuan events.example.com
+    node scripts/start-events.mjs Dot room-session-a 你的稳定角色标识 events.example.com
 
 3. 启动器输出本机地址和该绑定专用的令牌文件路径。仅允许受信任的私有网关读取令牌。网关应验证平台用户身份，限定为这个绑定的使用者，仅代理 /mcp 到 http://127.0.0.1:4196/mcp，将 Host 改为本机目标并覆盖 Authorization 为 Bearer 加空格和文件中的令牌。保留本机 Origin 校验。不要公开整个端口、转发 /api、把令牌贴进聊天或上传 bridge.key。本机接口使用静态令牌，平台需要的 OAuth 等认证由网关处理。
 4. 在支持 MCP Events 的宿主配置上述受保护的 HTTPS 接入点，授权后台事件任务及所需工具。可在目标会话中提出以下要求。

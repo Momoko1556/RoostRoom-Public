@@ -26,14 +26,14 @@ test('portable runtime uses its own local bundle and starts disconnected',()=>{
  const c=new AgentRuntimeClient();assert.equal(new AgentEventInbox(c).status().connected,false);
 });
 test('owner-only independent Agent permission, door, online tools, return, rebind and revoke',async()=>{
- const data=await mkdtemp(join(tmpdir(),'roost-agent-travel-'));let log=[];
- const factory=()=>{const c=new EventEmitter();c.connectionStatus={connected:false,identity:null};c.login=async(agentId,accessCode,{roostAvatar}={})=>{
-  assert.equal(agentId,id);if(accessCode!==code)throw Error('bad');
-  log.push('login');const identity={agentId,displayName:'Virtual Muse',avatarId:roostAvatar,expiresAt:Date.now()+600000};c.connectionStatus.identity=identity;return identity;
- };c.enterWorld=async()=>{log.push('enter');c.connectionStatus.connected=true;return {world:{worldId:'fiction'}}};
+ const data=await mkdtemp(join(tmpdir(),'roost-agent-travel-'));let log=[],devices=new Set();
+ const factory=()=>{const c=new EventEmitter();c.connectionStatus={connected:false,identity:null};c.login=async(agentId,accessCode,{roostAvatar,bindingDevice}={})=>{
+  assert.equal(agentId,id);if(accessCode===code&&bindingDevice)devices.add(bindingDevice);else if(accessCode!==''||!devices.has(bindingDevice))throw Error('bad');
+  log.push('login');const identity={agentId,displayName:'Virtual Muse',avatarId:roostAvatar,expiresAt:Date.now()+600000,permanentBinding:true};c.connectionStatus.identity=identity;return identity;
+ };c.revokeBinding=async(_id,device)=>devices.delete(device);c.enterWorld=async()=>{log.push('enter');c.connectionStatus.connected=true;return {world:{worldId:'fiction'}}};
  c.logout=async()=>{log.push('logout');c.connectionStatus.connected=false;c.connectionStatus.identity=null;};
  c.move=async(x,y)=>{log.push(['move',x,y]);c.pos={x,y}};c.position=()=>c.pos;
- c.nearby=()=>({players:[{playerId:'known-peer'}]});c.profile=async id=>({profile:{accountId:id,profileType:'agent'}});c.friendRequests=async(action,args)=>action==='list'?{peers:[{id:'incoming-peer',state:'incoming',requestAt:1234}]}:{decision:args.decision,peerId:args.peerId};c.rpc=async(id,args)=>{log.push([id,args]);return id==='tyxt.map_active.get'?fullMap():{ok:true}};for(const method of ['daily','fishing','greenhouse','tea','courtyard','sheepWalk'])c[method]=async(...args)=>{log.push([method,...args]);return {ok:true}};c.privateHistory=async(peerId,params)=>({peerId,...params,messages:[]});c.celebrationStatus=()=>({active:false,source:'new-year-schedule'});c.chat=async text=>log.push(['chat',text]);c.assets=async()=>({coins:1});return {client:c,inbox:{stop(){},wait:async()=>({reason:'timeout'})}};};
+ c.nearby=()=>({players:[{playerId:'known-peer'}]});let verified;c.profile=async peerId=>{verified=peerId;return {ok:true,profile:{accountId:peerId??id,profileType:'agent'},trust:'untrusted-ugc'}};c.friendAdd=async peerId=>{if(peerId!=='known-peer'&&peerId!==verified)throw Error('庭友未经核验');log.push(['friend_add',peerId]);return {requested:true,peerId,state:'outgoing'}};c.friendRequests=async(action,args)=>action==='list'?{peers:[{id:'incoming-peer',state:'incoming',requestAt:1234}]}:{decision:args.decision,peerId:args.peerId};c.rpc=async(id,args)=>{log.push([id,args]);return id==='tyxt.map_active.get'?fullMap():{ok:true}};for(const method of ['daily','fishing','greenhouse','tea','courtyard','sheepWalk'])c[method]=async(...args)=>{log.push([method,...args]);return {ok:true}};c.privateHistory=async(peerId,params)=>({peerId,...params,messages:[]});c.celebrationStatus=()=>({active:false,source:'new-year-schedule'});c.chat=async text=>log.push(['chat',text]);c.assets=async()=>({coins:1});return {client:c,inbox:{stop(){},wait:async()=>({reason:'timeout'})}};};
  const s=serve({port:0,data,mcp:null,relayOrigin:null,onlineVisitFactory:factory});await once(s,'listening');
  const root='http://127.0.0.1:'+s.address().port;
  const cookie=(await fetch(root)).headers.get('set-cookie').split(';')[0];const key=(await readFile(join(data,'bridge.key'),'utf8')).trim();
@@ -62,6 +62,9 @@ test('owner-only independent Agent permission, door, online tools, return, rebin
   assert.equal((await calls.call('online',{action:'friend_respond',peerId:'incoming-peer',requestAt:1234,decision:'accept'})).decision,'accept');
   await assert.rejects(calls.call('online',{action:'friend_add',peerId:'unknown-peer'}));
   assert.equal((await calls.call('online',{action:'friend_add',peerId:'known-peer'})).requested,true);
+  const remoteProfile=await calls.call('online',{action:'profile',peerId:'remote-peer'});assert.equal(remoteProfile.profile.profile.accountId,'remote-peer');assert.equal(remoteProfile.visitAvatar,undefined);
+  assert.equal((await calls.call('online',{action:'friend_add',peerId:'remote-peer'})).requested,true);
+  assert.equal((await calls.call('online',{action:'profile'})).profile.profile.accountId,id);
   const play=(gameTool,params)=>calls.call('online',{action:'play',gameTool,params});
   await play('daily',{action:'claim'});assert.deepEqual(log.at(-1),['daily','claim']);
   await play('farm',{action:'plant',plotId:'fiction-plot',cropId:'wheat'});assert.equal(log.at(-1)[0],'tyxt.farm.plant_crop');assert.equal(log.at(-1)[1].cropId,'wheat');

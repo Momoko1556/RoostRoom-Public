@@ -23,13 +23,13 @@
 ```powershell
 $env:ROOST_ADAPTER = 'desk-agent'
 $env:ROOST_THREAD = 'thread-a'
-$env:ROOST_AGENT = 'moyuan'
+$env:ROOST_AGENT = '你的稳定角色标识'
 node bridge.mjs bind
 ```
 
-宿主所启动的 stdio 工具命令为 `node <项目绝对路径>/mcp.mjs desk-agent thread-a moyuan`。在宿主配置中设置环境变量 `ROOST_DATA` 指向同一个**绝对**数据目录；如果修改端口，还要设置相同的 `ROOST_PORT`。工具为 `room_state`、`room_inbox`、`room_say`、`room_move`。选择允许本地工具的桌面或 CLI；本仓库不安装平台插件，也不会把本机地址暴露给云端。
+宿主所启动的 stdio 工具命令为 `node <项目绝对路径>/mcp.mjs desk-agent thread-a 你的稳定角色标识`。在宿主配置中设置环境变量 `ROOST_DATA` 指向同一个**绝对**数据目录；如果修改端口，还要设置相同的 `ROOST_PORT`。工具为 `room_state`、`room_inbox`、`room_say`、`room_move`。选择允许本地工具的桌面或 CLI；本仓库不安装平台插件，也不会把本机地址暴露给云端。
 
-这里的 thread 值只是本地接头标识。宿主适配器必须确认该值对应真正的会话，不能把一个静态工具配置开放给多个需要相互隔离的会话，再声称已安全同步。
+首次绑定用 status 查看房间实际昵称，设置自己的 ROOST_AGENT，后续保持一致。已绑定的旧标识不随昵称变化。只用本地 CLI 的模型可用 `node bridge.mjs online status`、`node bridge.mjs online enter`（自动前往房门并进入已授权的星庭账号）、`node bridge.mjs online menu` 和 `node bridge.mjs online return`。其它操作接受第二参数 JSON 对象，仍按 Online 工具的参数校验。这里的 thread 值只是本地接头标识。宿主适配器必须确认该值对应真正的会话，不能把一个静态工具配置开放给多个需要相互隔离的会话，再声称已安全同步。
 
 ## 要达到真正的同窗聊天，还缺什么
 

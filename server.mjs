@@ -34,7 +34,7 @@ for(const name of ['watch','sleep','groom','hop','crouch']){
  const path='paint/cat/cat-'+name+'.webp';files['/'+path]=[path,'image/webp'];
 }
 const userKinds=new Set(['player','codex-pause','call-cat','interact','invite','chat','customize','fixture','answer-invite','finish-affection']);
-export function serve({port=4196,ask,mcp=eventConfig(),data=process.env.ROOST_DATA||'data',onlineUrl=process.env.ROOST_ONLINE_URL||DEFAULT_ONLINE_URL,onlineApiUrl=process.env.ROOST_ONLINE_API_URL,onlineServerKey=process.env.ROOST_ONLINE_SERVER_KEY,onlineVisitFactory,relayOrigin,relayReleaseConfigFile,allowLoopbackRelayTest=false,cloudOwnerApproval=true,relayInviteMode,relayEnrollmentToken=process.env.ROOST_RELAY_ENROLLMENT_FILE?readFileSync(process.env.ROOST_RELAY_ENROLLMENT_FILE,'utf8').trim():process.env.ROOST_RELAY_ENROLLMENT_TOKEN||null}={}) {
+export function serve({port=4196,ask,mcp=eventConfig(),data=process.env.ROOST_DATA||'data',onlineUrl=process.env.ROOST_ONLINE_URL||DEFAULT_ONLINE_URL,onlineApiUrl=process.env.ROOST_ONLINE_API_URL,onlineServerKey=process.env.ROOST_ONLINE_SERVER_KEY,onlineVisitFactory,listenerGraceMs=15000,relayOrigin,relayReleaseConfigFile,allowLoopbackRelayTest=false,cloudOwnerApproval=true,relayInviteMode,relayEnrollmentToken=process.env.ROOST_RELAY_ENROLLMENT_FILE?readFileSync(process.env.ROOST_RELAY_ENROLLMENT_FILE,'utf8').trim():process.env.ROOST_RELAY_ENROLLMENT_TOKEN||null}={}) {
  if(relayOrigin===undefined){const defaults=readCloudReleaseConfig({file:relayReleaseConfigFile});relayOrigin=defaults.origin;relayInviteMode??=defaults.inviteMode;if(defaults.warning)console.warn(defaults.warning);}
  relayInviteMode??=process.env.ROOST_RELAY_INVITE_MODE==='1';
  data=resolve(data);mkdirSync(data,{recursive:true,mode:0o700});
@@ -65,8 +65,17 @@ export function serve({port=4196,ask,mcp=eventConfig(),data=process.env.ROOST_DA
   }
  }
  const json=(res,n,o)=>{res.writeHead(n,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(o))};
- const waits=createWaiters(()=>state,json,()=>emit());
- const uiView=()=>({...view(state),listening:waits.active(),onlineVisit:onlineVisit.state()});
+ const waits=createWaiters(()=>state,json,()=>emit(),{graceMs:listenerGraceMs});
+ let listenerRevision=0,lastListenerKey='';
+ const listenerView=()=>{
+  const binding=state.binding,identity=JSON.stringify(binding);
+  const waitState=waits.status();
+  const listenerStatus=waitState!=='idle'?waitState:binding&&[...listeners.values()].some(value=>value===identity)?'invites':'idle';
+  const key=identity+'|'+listenerStatus;
+  if(key!==lastListenerKey){lastListenerKey=key;listenerRevision++;}
+  return {listenerStatus,listenerRevision,listening:listenerStatus!=='idle'};
+ };
+ const uiView=()=>({...view(state),...listenerView(),onlineVisit:onlineVisit.state()});
  const frame=()=>`data: ${JSON.stringify(uiView())}\n\n`;
  let lastUi='';
  const emit=()=>{if(!peers.size)return;const body=frame();if(lastUi!==body){lastUi=body;for(const p of peers){if(p.writableLength>1000000)p.destroy();else p.write(body);}}};
@@ -222,8 +231,8 @@ export function serve({port=4196,ask,mcp=eventConfig(),data=process.env.ROOST_DA
     if(listeners.size>=8)return json(res,429,{error:'邀请监听器过多'});
     res.writeHead(200,{'Content-Type':'text/event-stream','Cache-Control':'no-store'});
     listeners.set(res,JSON.stringify(state.binding));
-    res.on('close',()=>listeners.delete(res));
-    res.write(': ready\n\n');return;
+    res.on('close',()=>{if(listeners.delete(res))emit();});
+    res.write(': ready\n\n');emit();return;
    }
    if(req.method==='GET'&&url.pathname==='/api/events/status'&&asBridge){
     return json(res,200,{enabled:!!gateway,...gateway?.summary()});
@@ -234,7 +243,7 @@ export function serve({port=4196,ask,mcp=eventConfig(),data=process.env.ROOST_DA
     const {room,activity,avatar,avatarAction,avatarWaitingFor,avatarQueuedFor,needs,playerNeeds,job,cat}=view(settle(state,Date.now()));
     if(state.job?.mcp)job.jobId=state.job.id;
     return json(res,200,{events,status:{room:{name:room.name,agent:room.agent,owner:room.owner},
-     activity,avatar,avatarAction,avatarWaitingFor,avatarQueuedFor,needs,playerNeeds,job,cat,pending:events.length,listening:waits.active(),onlineVisit:onlineVisit.state()}});
+     activity,avatar,avatarAction,avatarWaitingFor,avatarQueuedFor,needs,playerNeeds,job,cat,pending:events.length,...listenerView(),onlineVisit:onlineVisit.state()}});
    }
    if(req.method==='GET'&&url.pathname==='/api/inbox'&&asBridge)return json(res,200,{events:inbox(state,Object.fromEntries(url.searchParams))});
    if(req.method==='POST'&&url.pathname==='/api/event'){
@@ -289,7 +298,7 @@ if(!asBridge&&!userKinds.has(msg?.kind))return json(res,403,{error:'仅 Agent �
  const timer=setInterval(()=>{settle(state,Date.now());emit();gateway?.observe();},2000).unref();
  const checkpoint=setInterval(()=>{try{save(state)}catch(e){console.error('保存失败:',e.code??e.message)}},60000).unref();
  server.once('listening',()=>{pollWork();responder.pump();void cloud.resume().catch(()=>{});});
- server.on('close',()=>{closed=true;void onlineVisit.close();cloud.close();gateway?.close();clearInterval(workTimer);responder.close();clearInterval(timer);clearInterval(checkpoint);});
+ server.on('close',()=>{closed=true;waits.close();void onlineVisit.close();cloud.close();gateway?.close();clearInterval(workTimer);responder.close();clearInterval(timer);clearInterval(checkpoint);});
  server.listen(port,'127.0.0.1');
  return server;
 }
